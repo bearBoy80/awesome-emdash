@@ -90,6 +90,10 @@ PRs welcome / 欢迎投稿 — see [PLUGINS.md](./PLUGINS.md) and [CONTRIBUTING.
 - [craft-to-emdash](https://github.com/altoption/craft-to-emdash) - Convert a Craft CMS 5 project into an EmDash seed.json / 把 Craft CMS 5 项目转成 EmDash seed
 - [RedeemID Shopify redirect theme](https://github.com/webmultipliers/redeemid-emdash-shopify-redirect-theme) - Shopify theme that sends storefront traffic to the EmDash site / Shopify 主题：店面流量跳到 EmDash 站
 - [X-Logger (EmDash)](https://github.com/forbiddenshock/X-Logger-emdash-Basic) - Cron-log X posts into EmDash (D1 + R2) / 定时把 X 帖子写入 EmDash
+- [emdash-incidents](https://github.com/dszp/emdash-incidents) - Copy-in outage notices: banner, /status/ pages, RSS, and CLI / 故障公告套件：横幅、状态页、RSS 与 CLI
+- [emdash-deploy](https://github.com/LOSRC/emdash-deploy) - Checked Cloudflare Workers Builds deploy command (`@losrc/emdash-deploy`) / 带校验的 Cloudflare Workers Builds 部署命令
+- [emdash-edge-cache](https://github.com/LOSRC/emdash-edge-cache) - Workers Cache gateway in front of the EmDash site (`@losrc/emdash-edge-cache`) / 站点前的 Workers Cache 网关
+- [emdash-kit (Getonnet)](https://github.com/Getonnet/emdash-kit) - Shared EmDash admin/setup package for GetOnNet sites (`@getonnet/emdash-kit`) / GetOnNet 站点共用的 EmDash 配置包
 
 PRs welcome / 欢迎投稿.
 
@@ -103,6 +107,7 @@ PRs welcome / 欢迎投稿.
 - [HiEmdash Docs](https://github.com/web-casa/emdash-docs) - Community multilingual docs: onboarding, FAQ, translations ([live](https://docs.hiemdash.com)) / 社区多语言文档：入门、FAQ、翻译
 - [emdash-cms-mcp-ai-helper](https://github.com/probir-sarkar/emdash-cms-mcp-ai-helper) - Field notes for driving an EmDash site over MCP (procedures and failure modes) / 用 MCP 操作 EmDash 的实操笔记（流程与踩坑）
 - [emdash-workshop](https://github.com/harshil1712/emdash-workshop) - CMS Conf 2026 hands-on: ship, automate, and extend EmDash / CMS Conf 2026 实操：上线、自动化与扩展
+- [cms-conf-emdash-workshop](https://github.com/harshil1712/cms-conf-emdash-workshop) - CMS Conf 2026 attendee guide as an EmDash site / CMS Conf 2026 学员指南站（EmDash 站点）
 
 PRs welcome / 欢迎投稿.
 
@@ -222,6 +227,17 @@ Public sites built on EmDash. Source to browse — **not** reusable starters (th
 - [NewConnect](https://github.com/NewConnect-git/newconnect-site) - Newspaper-style site on EmDash + Cloudflare / 报纸风格站点（EmDash + Workers）
 - [emdash-heroui-blog](https://github.com/alfariesh/emdash-heroui-blog) - Indonesian EmDash blog + HeroUI, with a React Native reader ([live](https://emdash.alfariesh.ai.id)) / 印尼语博客（HeroUI + RN 阅读端）
 - [Vieille-Europe](https://github.com/Heliumrich/emdash-vieille-europe) - Railway journal on Astro static + EmDash ([live](https://test.vieille-europe.ch)) / 铁路手记（静态页 + EmDash）
+- [rser.me](https://github.com/freekrai/rser.me) - Self-hosted link-in-bio and short links on EmDash ([live](https://rser.me)) / 自托管 link-in-bio 与短链
+- [DigitalSuggest CMS](https://github.com/raman230298/digitalsuggest-cms) - DigitalSuggest studio on EmDash + D1 ([live](https://cms.digitalsuggest.com/_emdash/admin)) / DigitalSuggest 的 EmDash 后台
+- [Clenz](https://github.com/clenz-web/clenz2026) - Detox and massage studio in Roermond ([live](https://clenz.org)) / 荷兰 Roermond 按摩工作室
+- [Randyl Homes](https://github.com/wilkinson4/lafaver_and_walters_emdash_site) - LaFaver and Walters realty site (WordPress → EmDash) / 房地产站点（WordPress 迁入）
+- [hypergamerx](https://github.com/GunixDev/hypergamerx) - Video-game articles on Astro + EmDash ([live](https://hypergamerx.com/)) / 游戏评论文章站
+- [Shelley B Photography](https://github.com/belize2004/shelleybphotography-emdash) - Photography portfolio on EmDash ([live](https://shelleybphotography.flowwebdesigner.com)) / 摄影作品集
+- [cgstewart.dev](https://github.com/Rocktown-Labs/cgstewart) - Portfolio and engineering blog on EmDash + Cloudflare ([live](https://cgstewart.dev)) / 作品集与工程博客
+- [Life at the Nest](https://github.com/Ethan-Matlack/lifeatthenest-website) - Blog, printable recipes, and affiliate shop ([live](https://lifeatthenest.com)) / 博客、可打印食谱与联盟店
+- [Tavis](https://github.com/tavis-sdn-bhd/tavis-live-website) - Malaysian Form 1–5 tuition marketing site ([live](https://tavis.live)) / 马来西亚中学补习营销站
+- [TV FIT](https://github.com/yukihirohase/tv-fit) - TV-stand compatibility search ([live](https://tv-fit.com/)) / 电视支架适配查询
+- [imeankenshin.com](https://github.com/imeankenshin/imeankenshin.com) - Personal site and blog on EmDash + Hyperdrive/Postgres ([live](https://imeankenshin.com)) / 个人站 + 博客（Hyperdrive + Postgres）
 
 PRs welcome / 欢迎投稿.
 
@@ -233,6 +249,7 @@ PRs welcome / 欢迎投稿.
 - [Porting WordPress Plugins Guide](https://docs.emdashcms.com/migration/porting-plugins/) - Rewrite plugins in TypeScript / 将插件改写为 TypeScript
 - [WordPress Import Wizard](https://docs.emdashcms.com/migration/from-wordpress/) - Built-in WXR / REST / WordPress.com import / 内置导入向导
 - [wordpress-to-emdash](https://github.com/SimpleThingsLtd/wordpress-to-emdash) - Agent skill / Claude Code plugin: migrate a WordPress site without dropping embeds or URLs / Agent skill：WordPress 迁入且保留嵌入与旧 URL
+- [wp-esc](https://github.com/astronomic-dev/wp-esc) - Agent skills: inventory a WordPress site and plan a move to Astro or EmDash / Agent skill：盘点 WordPress 并规划迁到 Astro/EmDash
 
 ## Community / 社区
 

@@ -82,6 +82,8 @@ Shipped in the [emdash monorepo `packages/plugins`](https://github.com/emdash-cm
 - [MyOG](https://github.com/MyOG-social/emdash-plugin-myog) - MyOG.social og:image / twitter:image for pages without an image / 无图页面自动生成 OG 图 · ★0 · forks 0 · updated 2026-11-01
 - [emdash-ai-helper](https://github.com/gvonbergen/emdash-ai-helper) - Write a meta description on publish when missing / 发布时补写缺失的 meta description · ★0 · forks 0 · updated 2026-11-08
 - [Agent Ready](https://github.com/WorkPodsAgents/emdash-agent-ready) - Check entries for search engines, AI answers, and AI agents (`agent-ready`) / 检查条目是否适合搜索引擎与 AI · ★0 · forks 0 · updated 2026-11-06
+- [SEOdash](https://github.com/stevenorechow/seodash) - SEO score, content analysis, structured data, and instant indexing (`seodash`) / SEO 评分、内容分析、结构化数据与即时收录
+- [Cookieless Analytics](https://github.com/infinitnet/cookieless-analytics) - Self-hosted cookieless analytics plugin (`@infinitnet/cookieless-analytics`) / 自托管无 Cookie 分析插件
 
 ### Email & Forms / 邮件与表单
 
@@ -132,6 +134,7 @@ Shipped in the [emdash monorepo `packages/plugins`](https://github.com/emdash-cm
 - [emdash-plugin-contact-form (murai-sketch)](https://github.com/murai-sketch/emdash-plugin-contact-form) - Sandboxed contact form: inbox, anti-spam, notify, confirm, retention / 沙箱联系表单：收件、反垃圾、通知、确认与留存 · ★0 · forks 0 · updated 2026-11-02
 - [ChatEase Contact Form](https://github.com/bagooon/emdash-chatease-contact-form) - Contact form that posts to a ChatEase board (`@bagooon/chatease-emdash-form`) / 提交到 ChatEase 聊天板的联系表单 · ★0 · forks 0 · updated 2026-11-08
 - [emdash-newsletter](https://github.com/ryanedick/emdash-newsletter) - beehiiv-style newsletters: list, campaigns, segments, A/B, SMTP/Resend/SES / 自托管 newsletter：订阅、活动、分段、A/B 与多发信渠道 · ★0 · forks 0 · updated 2026-11-11
+- [emdash-resend-kit](https://github.com/theserverlessdev/emdash-resend-kit) - Resend provider plus delivery log, webhooks, and suppression list / Resend：发信、投递日志、webhook 与抑制名单
 
 ### Commerce / 电商
 
@@ -198,6 +201,8 @@ Shipped in the [emdash monorepo `packages/plugins`](https://github.com/emdash-cm
 - [Popups](https://github.com/moorage-dev/moorage/tree/main/packages/plugin-popups) - Top bars, slide-ins, popups and in-page boxes using an official Forms form, at most one per visit, waiting for the cookie banner (`@moorage/plugin-popups`) · ★2 · forks 0 · updated 2026-11-16
 - [site-notice](https://github.com/raphaelApard/emdash-plugin-site-notice) - Scheduled Markdown announcement banner, admin + MCP (`emdash-plugin-site-notice`) / 可定时 Markdown 全站公告栏 · ★0 · forks 0 · updated 2026-10-31
 - [EmDash To Bluesky](https://github.com/RieTamura/EmDash-To-Bluesky) - Share a post on Bluesky once when first published (`bluesky-share`) / 首次发布时同步到 Bluesky · ★0 · forks 0 · updated 2026-11-16
+- [emdash-plugin-bluesky (david-macias)](https://github.com/david-macias/emdash-plugin-bluesky) - Embed a Bluesky feed or post (public API, cached) / 嵌入 Bluesky 动态或单帖（公开 API，带缓存）
+- [EmDash To Discord](https://github.com/RieTamura/EmDash-To-Discord) - Share a post card to Discord once when first published (`discord-share`) / 首次发布时把卡片发到 Discord
 
 ### Media & Galleries / 媒体与图库
 
@@ -270,6 +275,14 @@ Shipped in the [emdash monorepo `packages/plugins`](https://github.com/emdash-cm
 - [Kerna](https://github.com/kodlabstdio/kerna) - Agent-first page builder: compose pages from a design system, reviewer approves (early) / Agent 优先页面构建器（设计系统 + 审核，早期）
 - [EmDash Featured Post](https://github.com/joyce5438/emdash-Featured-Post) - Pick homepage featured posts from the post editor (`emdash-featured-post`) / 在文章编辑器中选择首页精选文章 · ★1 · forks 0 · updated 2026-11-04
 - [emdash-plugin-site-blocks](https://github.com/Ariadne-Ops/emdash-plugin-site-blocks) - Drupal-style region blocks with show/hide path rules / Drupal 风格区域区块（路径显示/隐藏规则） · ★0 · forks 0 · updated 2026-11-01
+- [emdash-plugin-page-builder (jimiryquai)](https://github.com/jimiryquai/emdash-plugin-page-builder) - Versioned block types and Astro components on EmDash fields / 版本化区块类型与 Astro 组件
+- [Folio](https://github.com/couponzania/emdash-folio) - 13 editor blocks and 13 chart types as accessible HTML (`emdash-folio`) / 13 种文章区块与图表（服务端 HTML）
+- [emdash-product-box](https://github.com/gatilab/emdash-product-box) - Affiliate product box + Product JSON-LD, optional Amazon pricing (`@gatilab/emdash-product-box`) / 联盟商品框与 JSON-LD（可选 Amazon 价格）
+- [emdash-footnotes](https://github.com/gatilab/emdash-footnotes) - Portable Text / `[fn]` footnotes with hover previews (`@gatilab/emdash-footnotes`) / 脚注：上标、悬停预览与文末列表
+- [emdash-randomizer](https://github.com/alexlmiller/emdash-randomizer) - Uncached `/random` redirects to a published post (`emdash-plugin-randomizer`) / 随机跳转到已发布文章
+- [Narkis headshot photographers](https://github.com/SignedAdam/emdash-plugin-narkis) - Insert local headshot photographers from the Narkis directory (`headshot-photographers`) / 从 Narkis 目录插入本地头像摄影师
+- [Motoyomi](https://github.com/LLL-development/motoyomi) - Local Japanese internal-link suggestions in the editor (WP + EmDash) / 日语内部链接候选（本地，不外发正文）
+- [emdash-revision](https://github.com/noelserdna/emdash-revision) - Editorial review: anchored comments, AI fixes, second pass, then publish / 编辑审校：锚定批注、AI 修改、二审后发布
 - [Content Approval](https://github.com/moorage-dev/moorage/tree/main/packages/plugin-approvals) - Publish becomes a request a second person approves or sends back with a note, including changes made over MCP (`@moorage/plugin-approvals`, [registry](https://plugins.emdashcms.com/plugins/@moorage.dev/approvals)) · ★2 · forks 0 · updated 2026-11-16
 
 ### Accessibility, Privacy & Security / 无障碍、隐私与安全
@@ -289,6 +302,8 @@ Shipped in the [emdash monorepo `packages/plugins`](https://github.com/emdash-cm
 - [Accessibility Toolkit](https://github.com/susheel250/accessibility-toolkit) - WCAG 2.2 AA / ADA visitor widget: contrast, text size, motion, profiles / 访客无障碍工具条（对比度、字号、动效、预设） · ★0 · forks 0 · updated 2026-11-02
 - [emdash-nospam](https://github.com/apsulis/emdash-nospam) - CAPTCHA-free form anti-spam: timing token, honeypot, per-IP rate limit (`@apsulis/emdash-nospam`) / 无验证码表单反垃圾（时序令牌、蜜罐、按 IP 限流） · ★0 · forks 0 · updated 2026-10-20
 - [site-gate](https://github.com/molyinc/emdash-plugin-site-gate) - Site-wide password lock or server-side 503 maintenance gate / 全站密码锁或服务端 503 维护门禁 · ★0 · forks 0 · updated 2026-11-06
+- [Privacy Choices (tagperfect)](https://github.com/tagperfect/emdash-plugin-consent) - Cookie banner, Consent Mode v2, and consent-gated GTM/GA4/Meta (`@tagperfect/emdash-plugin-consent`) / Cookie 横幅、Consent Mode v2 与按同意加载标签
+- [emdash-privacy](https://github.com/theweekendprojects/emdash-privacy) - Per-site GDPR/TDDDG cookie consent with c15t, Consent Mode v2, proof in D1 / 站点 Cookie 同意：c15t、Consent Mode v2、证据存 D1
 
 ### Internationalization / 国际化
 
@@ -301,6 +316,8 @@ Shipped in the [emdash monorepo `packages/plugins`](https://github.com/emdash-cm
 - [spark-emdash-multilingual](https://github.com/dimitrisurber/spark-emdash-multilingual) - Companion to spark-emdash: locale switch, translation status, side-by-side editing / spark-emdash 配套：语言切换、翻译状态、对照编辑 · ★0 · forks 0 · updated 2026-05-24
 - [EmDash-PT-BR](https://github.com/GabrielChaves-Dev/EmDash-PT-BR) - Brazilian Portuguese translation overlay for the EmDash admin UI / EmDash 后台界面葡语（巴西）翻译 · ★0 · forks 0 · updated 2026-04-12
 - [emdash-schema-i18n](https://github.com/NimitzUA/emdash-schema-i18n) - Localize collection/field/block labels in the EmDash admin UI / 后台本地化集合、字段与区块标签 · ★0 · forks 0 · updated 2026-10-18
+- [LangRelay](https://github.com/langrelay/emdash) - Push live-page changes to LangRelay for translation (`@langrelay/emdash-plugin`) / 把已发布页变更推到 LangRelay 做翻译
+- [Eventual RSVP Locales](https://github.com/Vermeulen-Solutions/eventual-rsvp-locales) - Translation packs and message runtime for Eventual RSVP plugins (`@vermeulen.solutions/eventual-locales`) / Eventual RSVP 插件的翻译包与消息运行时
 
 ### Integrations & Notifications / 集成与通知
 
@@ -335,6 +352,7 @@ Shipped in the [emdash monorepo `packages/plugins`](https://github.com/emdash-cm
 - [Notion To EmDash](https://github.com/RieTamura/Notion-To-EmDash) - Publish Notion database pages as posts (`notion-to-emdash`) / 把 Notion 数据库页面发成文章 · ★0 · forks 0 · updated 2026-11-16
 - [deed.page](https://github.com/f-o-x11/emdash-plugin-deed-page) - Publish any post or page to a permanent `*.deed.page` URL / 把条目发布到永久 deed.page 地址 · ★0 · forks 0 · updated 2026-10-31
 - [modo-liga](https://github.com/noelserdna/emdash-modo-liga) - Fail over Cloudflare sites in Spain during LaLiga blocks (`emdash-modo-liga`) / 西甲封锁期间把站点切到 Netlify 镜像 · ★0 · forks 0 · updated 2026-11-08
+- [LeadConnector](https://github.com/hansakoch/emdash-leadconnector) - Share entries to GoHighLevel Social Planner from the editor (`leadconnector`) / 从编辑器把条目发到 GoHighLevel Social Planner
 
 ### Learning & Verticals / 学习与垂直领域
 
@@ -354,6 +372,9 @@ Shipped in the [emdash monorepo `packages/plugins`](https://github.com/emdash-cm
 - [Keyboard Sizes](https://github.com/hlplanet/emdash-keyboard-sizes) - Compare keyboard sizes and desk fit (`keyboard-sizes`) / 键盘尺寸对比与桌面适配 · ★0 · forks 0 · updated 2026-11-02
 - [HSA Limits](https://github.com/mavericksolutions7/emdash-hsa-limits) - IRS HSA/HDHP contribution limits widget (`hsa-limits`) / IRS HSA/HDHP 限额小组件 · ★0 · forks 0 · updated 2026-11-01
 - [Shift Checklists](https://github.com/TenorOps/emdash-shift-checklists) - Restaurant opening/closing checklists per location (`tenorops-emdash-shift-checklists`) / 餐厅开/闭店检查表 · ★0 · forks 0 · updated 2026-11-01
+- [Learnomy](https://github.com/wbcomdesigns/emdash-learnomy) - Free courses, lessons, enrollment, progress, and quizzes (`@wbcomdesigns/learnomy`) / 免费课程：课时、报名、进度与测验
+- [Eventual RSVP Core](https://github.com/Vermeulen-Solutions/eventual-rsvp-core) - Native events: rich text, recurrence, feeds (`@vermeulen.solutions/eventual`) / 原生活动：富文本、重复日程与订阅
+- [Eventual RSVP Registrations](https://github.com/Vermeulen-Solutions/eventual-rsvp-registrations) - Event signup, waitlist, reminders, and door list (`@vermeulen.solutions/eventual-attendance`) / 活动报名：候补、提醒与签到名单
 
 ### Auth & Identity / 认证与身份
 
@@ -431,6 +452,10 @@ Shipped in the [emdash monorepo `packages/plugins`](https://github.com/emdash-cm
   - [events](https://github.com/semics-uk/emdash-plugins/tree/main/packages/events) - Tickets, capacity, waitlist, recurring slots, check-in (`@semics-tech/emdash-events`) / 活动订票：容量、候补、时段、签到
   - [esign](https://github.com/semics-uk/emdash-plugins/tree/main/packages/esign) - One-signer envelopes, hashed audit trail, signed PDF + `/verify` (`@semics-tech/emdash-esign`) / 电子签名：单人签署、审计链、PDF 核验
   - [events-suite](https://github.com/semics-uk/emdash-plugins/tree/main/packages/events-suite) - Booking form with inline waiver signing (`@semics-tech/emdash-events-suite`) / 预订表单内嵌弃权书签署
+- [mosugi/emdash-plugins](https://github.com/mosugi/emdash-plugins) - External media import and default OG image (`@mosugi/*`) / 外链导入媒体与默认 OG 图
+  - [external-media](https://github.com/mosugi/emdash-plugins/tree/main/packages/external-media) - Import images from allowed URLs (Canva) as MCP tools (`@mosugi/emdash-plugin-external-media`) / 从白名单 URL 导入图片（MCP）
+  - [og-image](https://github.com/mosugi/emdash-plugins/tree/main/packages/og-image) - Default Open Graph image on Workers (`@mosugi/emdash-plugin-og-image`) / Workers 上生成默认 OG 图
+- [emdash-commerce (zawoj)](https://github.com/zawoj/emdash-commerce) - Stripe catalog, image hotspots, design system, and demo storefront / Stripe 店面合集：商品、热区字段与演示店
 
 PRs welcome / 欢迎投稿.
 

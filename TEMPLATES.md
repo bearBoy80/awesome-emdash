@@ -115,6 +115,7 @@ Source: [emdash monorepo `templates/`](https://github.com/emdash-cms/emdash/tree
 - [awebsomestuff/emdash-template-marketing](https://github.com/awebsomestuff/emdash-template-marketing) - Conversion-focused landing page template (Cloudflare Workers) / 注重转化的落地页模板（Cloudflare Workers） · ★0 · forks 0 · updated 2026-04-02
 - [WBDS T1 (Holly)](https://github.com/Whitney-Bateson-Digital-Strategy/Template_Holly-Astro-EmDash_Websites) - Client-editable marketing site: services, menus, blog, testimonials ([demo](https://template-holly-astro-em-dash-websit.vercel.app)) / 客户可自助编辑的营销站模板 · ★0 · forks 0 · updated 2026-10-22
 - [emdash-cms-template (hyasynth)](https://github.com/hyasynth-ai/emdash-cms-template) - Cloudflare marketing site + `/blog` on one design system (D1/R2/KV) / 营销站 + 博客起步模板（同一套设计系统） · ★1 · forks 0 · updated 2026-11-04
+- [voidsite](https://github.com/taraxvoid/voidsite) - Small-business conversion starter on Cloudflare Workers (D1/R2/KV) / 小企业转化向起步模板（Workers）
 
 ### Portfolio & Personal / 作品集与个人站
 
@@ -148,6 +149,8 @@ Source: [emdash monorepo `templates/`](https://github.com/emdash-cms/emdash/tree
 - [Kexi](https://github.com/AK-103U/kexi) - Modern blog theme for Cloudflare Workers + EmDash (Astro, D1/R2) / 面向 Cloudflare + EmDash 的现代博客主题 · ★0 · forks 0 · updated 2026-10-16
 - [MyTimeline](https://github.com/RieTamura/emdash-theme-mytimeline) - Timeline theme: posts, works, Bluesky and RSS in one feed / 时间线主题：文章、作品、Bluesky 与 RSS · ★0 · forks 0 · updated 2026-11-05
 - [Quiet Pages](https://github.com/betterify/emdash-quietpages) - Magazine theme for essays and long-form, aurora hero, archive, search ([demo](https://quietpages.xocoweb.workers.dev/)) / 杂志主题：随笔/长文、aurora 头图、归档与搜索 · ★0 · forks 0 · updated 2026-11-07
+- [Milepost](https://github.com/jfordnet/milepost) - Highway-sign blog theme for Cloudflare Workers ([demo](https://milepost.jford.net)) / 公路路牌风格博客主题
+- [Sketchbook](https://github.com/fayazara/sketchbook) - Field-notebook personal-site theme on EmDash + Astro / 田野笔记本风格个人站主题
 
 ### Deploy & Stack Starters / 部署与技术栈脚手架
 
@@ -161,6 +164,8 @@ Source: [emdash monorepo `templates/`](https://github.com/emdash-cms/emdash/tree
 - [EmDash-Railway-Starter (Frank-WIll)](https://github.com/Frank-WIll/EmDash-Railway-Starter) - Railway starter kit from the official Node starter ([deploy](https://railway.com/deploy/emdash-starter)) / 基于官方 Node 起步模板的 Railway 脚手架 · ★0 · forks 0 · updated 2026-04-02
 - [astro-emdash-local-workshop](https://github.com/pwlee-xyz/astro-emdash-local-workshop) - Local-first Astro + EmDash portfolio workshop (Node + SQLite, no Cloudflare) / 本机作品集工作坊 starter（Node + SQLite，无需 Cloudflare） · ★0 · forks 0 · updated 2026-10-27
 - [Baseline starter](https://github.com/Vermeulen-Solutions/baseline) - Agent-first Astro + EmDash starter: design tokens, component quarantine, brief-to-launch / Agent 优先起步模板：设计 token、组件隔离、从 brief 到上线 · ★4 · forks 0 · updated 2026-11-16
+- [Himlio site](https://github.com/Walter-Co-AB/himlio-site) - Customer-site platform starter: `@himlio/site` runtime plus default design / 客户站平台起步：运行时包 + 默认设计
+- [emdash-railway (railhost)](https://github.com/railhost/emdash-railway) - Railway EmDash on Postgres with a locked setup wizard and tested updates ([deploy](https://railway.com/deploy/emdash-cms)) / Railway 模板：Postgres、锁定安装向导与自动更新
 
 PRs welcome / 欢迎投稿.
 
