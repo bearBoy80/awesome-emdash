@@ -84,6 +84,7 @@ Shipped in the [emdash monorepo `packages/plugins`](https://github.com/emdash-cm
 - [Agent Ready](https://github.com/WorkPodsAgents/emdash-agent-ready) - Check entries for search engines, AI answers, and AI agents (`agent-ready`) / 检查条目是否适合搜索引擎与 AI · ★0 · forks 0 · updated 2026-11-23
 - [SEOdash](https://github.com/stevenorechow/seodash) - SEO score, content analysis, structured data, and instant indexing (`seodash`) / SEO 评分、内容分析、结构化数据与即时收录 · ★1 · forks 0 · updated 2026-11-19
 - [Cookieless Analytics](https://github.com/infinitnet/cookieless-analytics) - Self-hosted cookieless analytics plugin (`@infinitnet/cookieless-analytics`) / 自托管无 Cookie 分析插件 · ★1 · forks 0 · updated 2026-11-23
+- [emdash-geo](https://github.com/noelserdna/emdash-geo) - GEO/SEO: Markdown content negotiation, `llms.txt`, and AI-agent readability (`emdash-geo`) / GEO/SEO：Markdown 内容协商、llms.txt 与 AI 可读性
 
 ### Email & Forms / 邮件与表单
 
@@ -170,6 +171,7 @@ Shipped in the [emdash monorepo `packages/plugins`](https://github.com/emdash-cm
 - [emdash-stripe (welbinator)](https://github.com/welbinator/emdash-stripe) - Stripe-powered ecommerce plugin / Stripe 电商插件 · ★0 · forks 0 · updated 2026-11-16
 - [RedeemID](https://github.com/webmultipliers/redeemid-emdash) - Shopify storefront, cart, checkout, accounts, and paywalls (`@redeemid/emdash`) / Shopify 店面、结账、会员与付费墙 · ★0 · forks 0 · updated 2026-11-20
 - [emdash-memberships](https://github.com/ryanedick/emdash-membership) - Magic-link members, Stripe plans, trials, coupons, revenue reports / 会员：魔法链接、Stripe 套餐、试用、优惠券与收入报表 · ★0 · forks 0 · updated 2026-11-11
+- [emdash-plugin-paystack](https://github.com/alexasomba/emdash-plugin-paystack) - Sandboxed Paystack checkout for DashCommerce Core (`emdash-plugin-paystack`) / DashCommerce 的 Paystack 沙箱结账
 
 ### Engagement & Social / 互动与社交
 
@@ -230,6 +232,7 @@ Shipped in the [emdash monorepo `packages/plugins`](https://github.com/emdash-cm
 - [All SVG Icons](https://github.com/Amitind/emdash-allsvgicons) - Search 416k+ SVG icons and fetch SVG server-side (`emdash-plugin-allsvgicons`) / 搜索 41 万+ SVG 图标并服务端拉取 · ★0 · forks 0 · updated 2026-11-01
 - [emdash-media-editor](https://github.com/joyce5438/emdash-media-editor) - Edit image alt text and captions from one admin page / 后台集中编辑图片 alt 与说明 · ★0 · forks 0 · updated 2026-11-04
 - [emdash-images](https://github.com/NimitzUA/emdash-images) - Server-side image pipeline: Astro service, Picture/PT image/gallery, cache warm-up (`@nimitzua/emdash-images`) / 服务端图片管线（Astro、Picture、缓存预热） · ★0 · forks 0 · updated 2026-11-04
+- [emdash-plugin-picture (NodeArt)](https://github.com/NodeArt/emdash-plugin-picture) - Responsive `<picture>` catalog with AVIF/PNG variants (`@nodeart/emdash-plugin-picture`) / 响应式 picture 图库（AVIF/PNG 变体）
 
 ### Content, Fields & Editor / 内容、字段与编辑器
 
@@ -284,6 +287,8 @@ Shipped in the [emdash monorepo `packages/plugins`](https://github.com/emdash-cm
 - [Motoyomi](https://github.com/LLL-development/motoyomi) - Local Japanese internal-link suggestions in the editor (WP + EmDash) / 日语内部链接候选（本地，不外发正文） · ★0 · forks 0 · updated 2026-11-16
 - [emdash-revision](https://github.com/noelserdna/emdash-revision) - Editorial review: anchored comments, AI fixes, second pass, then publish / 编辑审校：锚定批注、AI 修改、二审后发布 · ★0 · forks 0 · updated 2026-11-23
 - [Content Approval](https://github.com/moorage-dev/moorage/tree/main/packages/plugin-approvals) - Publish becomes a request a second person approves or sends back with a note, including changes made over MCP (`@moorage/plugin-approvals`, [registry](https://plugins.emdashcms.com/plugins/@moorage.dev/approvals)) · ★2 · forks 0 · updated 2026-11-23
+- [Layervale](https://github.com/Layervale-page-builder/layervale) - Native drag-and-drop visual page builder for EmDash admin (`layervale`) / 原生可视化拖拽页面构建器
+- [Training CTA Card](https://github.com/mandeeps207/elec-training-training-cta-card) - Training-resource and call-to-action card block (`training-cta-card`) / 培训资源与 CTA 卡片区块
 
 ### Accessibility, Privacy & Security / 无障碍、隐私与安全
 
@@ -353,6 +358,7 @@ Shipped in the [emdash monorepo `packages/plugins`](https://github.com/emdash-cm
 - [deed.page](https://github.com/f-o-x11/emdash-plugin-deed-page) - Publish any post or page to a permanent `*.deed.page` URL / 把条目发布到永久 deed.page 地址 · ★0 · forks 0 · updated 2026-10-31
 - [modo-liga](https://github.com/noelserdna/emdash-modo-liga) - Fail over Cloudflare sites in Spain during LaLiga blocks (`emdash-modo-liga`) / 西甲封锁期间把站点切到 Netlify 镜像 · ★0 · forks 0 · updated 2026-11-23
 - [LeadConnector](https://github.com/hansakoch/emdash-leadconnector) - Share entries to GoHighLevel Social Planner from the editor (`leadconnector`) / 从编辑器把条目发到 GoHighLevel Social Planner · ★0 · forks 0 · updated 2026-11-15
+- [Flux Importer](https://github.com/FluxImporter/emdash) - Import CSV, JSON, XML, Excel, and URL feeds with mapping, dry-run, and rollback (`@fluximporter/emdash`) / 导入 CSV/JSON/XML/Excel 与 URL 订阅（映射、试运行、回滚）
 
 ### Learning & Verticals / 学习与垂直领域
 
@@ -456,6 +462,10 @@ Shipped in the [emdash monorepo `packages/plugins`](https://github.com/emdash-cm
   - [external-media](https://github.com/mosugi/emdash-plugins/tree/main/packages/external-media) - Import images from allowed URLs (Canva) as MCP tools (`@mosugi/emdash-plugin-external-media`) / 从白名单 URL 导入图片（MCP）
   - [og-image](https://github.com/mosugi/emdash-plugins/tree/main/packages/og-image) - Default Open Graph image on Workers (`@mosugi/emdash-plugin-og-image`) / Workers 上生成默认 OG 图
 - [emdash-commerce (zawoj)](https://github.com/zawoj/emdash-commerce) - Stripe catalog, image hotspots, design system, and demo storefront / Stripe 店面合集：商品、热区字段与演示店 · ★0 · forks 0 · updated 2026-11-17
+- [BorislavHr/emdash-plugins](https://github.com/BorislavHr/emdash-plugins) - Trusted review-link, Discord, and IndexNow plugins (`@borislavhr/*`) / 审阅链接、Discord 通知与 IndexNow 插件合集
+  - [review-link](https://github.com/BorislavHr/emdash-plugins/tree/main/packages/review-link) - Long-lived private draft link for reviewers without admin (`@borislavhr/emdash-plugin-review-link`) / 给无后台账号审阅者的长期草稿链接
+  - [discord](https://github.com/BorislavHr/emdash-plugins/tree/main/packages/discord) - Discord post on first publish, with retries and an hourly cap (`@borislavhr/emdash-plugin-discord`) / 首次发布时发 Discord（重试与每小时上限）
+  - [indexnow](https://github.com/BorislavHr/emdash-plugins/tree/main/packages/indexnow) - IndexNow on publish, unpublish, and delete from the live site (`@borislavhr/emdash-plugin-indexnow`) / 线上站发布/下线/删除时推送 IndexNow
 
 PRs welcome / 欢迎投稿.
 

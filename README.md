@@ -94,6 +94,11 @@ PRs welcome / 欢迎投稿 — see [PLUGINS.md](./PLUGINS.md) and [CONTRIBUTING.
 - [emdash-deploy](https://github.com/LOSRC/emdash-deploy) - Checked Cloudflare Workers Builds deploy command (`@losrc/emdash-deploy`) / 带校验的 Cloudflare Workers Builds 部署命令
 - [emdash-edge-cache](https://github.com/LOSRC/emdash-edge-cache) - Workers Cache gateway in front of the EmDash site (`@losrc/emdash-edge-cache`) / 站点前的 Workers Cache 网关
 - [emdash-kit (Getonnet)](https://github.com/Getonnet/emdash-kit) - Shared EmDash admin/setup package for GetOnNet sites (`@getonnet/emdash-kit`) / GetOnNet 站点共用的 EmDash 配置包
+- [emdash-import (swissky)](https://github.com/swissky/emdash-import) - Convert a WordPress WXR (Elementor/Divi) into an EmDash `.emdash` site package / 把 WordPress WXR（含 Elementor/Divi）转成 EmDash 站点包
+- [my-emdash-k8s](https://github.com/TAOUBI-123/my-emdash-k8s) - EmDash CMS in Docker and Kubernetes / 用 Docker 与 Kubernetes 跑 EmDash
+- [emdash-for-google-sites](https://github.com/ErycTheGreat/emdash-for-google-sites) - Put an EmDash blog on a Google Sites domain via a Cloudflare Worker / 经 Worker 给 Google Sites 域名挂上 EmDash 博客
+- [ghost-to-emdash](https://github.com/cedricgodart/ghost-to-emdash) - Scripts to migrate a Ghost site to EmDash (posts, pages, tags, URLs) / 把 Ghost 站点迁到 EmDash（文章、页面、标签、URL）
+- [emdash-plugin-size-bench](https://github.com/dinkuskit/emdash-plugin-size-bench) - Benchmark sandboxed plugin load cost (cold/warm isolate, memory) / 沙箱插件体积与加载开销基准
 
 PRs welcome / 欢迎投稿.
 
@@ -238,6 +243,13 @@ Public sites built on EmDash. Source to browse — **not** reusable starters (th
 - [Tavis](https://github.com/tavis-sdn-bhd/tavis-live-website) - Malaysian Form 1–5 tuition marketing site ([live](https://tavis.live)) / 马来西亚中学补习营销站
 - [TV FIT](https://github.com/yukihirohase/tv-fit) - TV-stand compatibility search ([live](https://tv-fit.com/)) / 电视支架适配查询
 - [imeankenshin.com](https://github.com/imeankenshin/imeankenshin.com) - Personal site and blog on EmDash + Hyperdrive/Postgres ([live](https://imeankenshin.com)) / 个人站 + 博客（Hyperdrive + Postgres）
+- [Findlay Masonic Temple](https://github.com/Abstract-Data/findlay-masonic-emdash) - Lodge, chapter, and calendar site replacing findlaymason.org / 共济会会所站点（替换 findlaymason.org）
+- [Applied Statistics for Economics](https://github.com/tomoto0/statistics-learning-site) - 42-module econometrics learning site ([live](https://statistical-finance-lab-preview.bidwise-uk.workers.dev/)) / 计量经济学学习站（42 个模块）
+- [gabrielreis.dev](https://github.com/gabrielreisn/website) - Digital garden and portfolio on Astro + EmDash ([live](https://gabrielreis.dev)) / 数字花园与作品集
+- [alxjrvs.com](https://github.com/alxjrvs/alxjrvs-dot-com) - Personal site on Astro + EmDash D1 ([live](https://alxjrvs.com)) / 个人站（内容全在 EmDash D1）
+- [dmesg.app](https://github.com/BennyThink/Blog) - Self-hosted blog migrated from WordPress ([live](https://dmesg.app/)) / WordPress 迁入的自托管博客
+- [Creativico](https://github.com/aryusniardi/creativico-portfolio) - Creative talent portfolio on Astro + EmDash ([live](https://creativico-portfolio.aryusniardi15.workers.dev)) / 创意作品集
+- [Saccoccio & Associés](https://github.com/stonepower/saccoccio-site) - Notary office site in Manosque ([live](https://saccoccio-prod.lcollin.workers.dev)) / 马诺斯克公证处站点
 
 PRs welcome / 欢迎投稿.
 
@@ -250,6 +262,7 @@ PRs welcome / 欢迎投稿.
 - [WordPress Import Wizard](https://docs.emdashcms.com/migration/from-wordpress/) - Built-in WXR / REST / WordPress.com import / 内置导入向导
 - [wordpress-to-emdash](https://github.com/SimpleThingsLtd/wordpress-to-emdash) - Agent skill / Claude Code plugin: migrate a WordPress site without dropping embeds or URLs / Agent skill：WordPress 迁入且保留嵌入与旧 URL
 - [wp-esc](https://github.com/astronomic-dev/wp-esc) - Agent skills: inventory a WordPress site and plan a move to Astro or EmDash / Agent skill：盘点 WordPress 并规划迁到 Astro/EmDash
+- [wp2emdash (nurkamol)](https://github.com/nurkamol/wp2emdash) - WordPress (Gutenberg/Elementor/Divi/WPBakery) → EmDash on Cloudflare, with loss-check gates / WordPress 迁入 Cloudflare EmDash（含丢失检查）
 
 ## Community / 社区
 

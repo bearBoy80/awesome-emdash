@@ -116,6 +116,7 @@ Source: [emdash monorepo `templates/`](https://github.com/emdash-cms/emdash/tree
 - [WBDS T1 (Holly)](https://github.com/Whitney-Bateson-Digital-Strategy/Template_Holly-Astro-EmDash_Websites) - Client-editable marketing site: services, menus, blog, testimonials ([demo](https://template-holly-astro-em-dash-websit.vercel.app)) / 客户可自助编辑的营销站模板 · ★0 · forks 0 · updated 2026-10-22
 - [emdash-cms-template (hyasynth)](https://github.com/hyasynth-ai/emdash-cms-template) - Cloudflare marketing site + `/blog` on one design system (D1/R2/KV) / 营销站 + 博客起步模板（同一套设计系统） · ★1 · forks 0 · updated 2026-11-04
 - [voidsite](https://github.com/taraxvoid/voidsite) - Small-business conversion starter on Cloudflare Workers (D1/R2/KV) / 小企业转化向起步模板（Workers） · ★0 · forks 0 · updated 2026-11-13
+- [Astronomic Starter](https://github.com/astronomic-dev/astronomic-starter) - Free Astro + EmDash product-site starter with blog and guides ([site](https://astronomic.dev/themes/starter)) / 免费产品站起步模板（博客与指南）
 
 ### Portfolio & Personal / 作品集与个人站
 
@@ -127,6 +128,7 @@ Source: [emdash monorepo `templates/`](https://github.com/emdash-cms/emdash/tree
 - [emdash-theme-persona-bio](https://github.com/ahmetcigsar/emdash-theme-persona-bio) - Personal profile + blog theme for EmDash + Astro / 个人简介与博客主题 · ★4 · forks 1 · updated 2026-09-21
 - [Biolink](https://github.com/bitdoze/emdash-biolink-theme) - Link-in-bio theme: profile, socials, reorderable blocks, per-page theming (Workers + D1/R2) / Link-in-bio 主题：主页、社交、可排序区块、每页主题 · ★1 · forks 0 · updated 2026-10-01
 - [blogfolio](https://github.com/riipandi/blogfolio) - EmDash Blogfolio: visual portfolio + blog (sandbox-workerd) / EmDash 作品集 + 博客模板 · ★1 · forks 1 · updated 2026-10-20
+- [emdash-agent-ready (ai-rio)](https://github.com/ai-rio/emdash-agent-ready) - Portfolio starter with MCP, A2A, discovery files, and `llms.txt` / Agent 可读作品集起步模板（MCP、A2A、llms.txt）
 
 ### Commerce & Business / 电商与商业
 
@@ -151,6 +153,8 @@ Source: [emdash monorepo `templates/`](https://github.com/emdash-cms/emdash/tree
 - [Quiet Pages](https://github.com/betterify/emdash-quietpages) - Magazine theme for essays and long-form, aurora hero, archive, search ([demo](https://quietpages.xocoweb.workers.dev/)) / 杂志主题：随笔/长文、aurora 头图、归档与搜索 · ★0 · forks 0 · updated 2026-11-07
 - [Milepost](https://github.com/jfordnet/milepost) - Highway-sign blog theme for Cloudflare Workers ([demo](https://milepost.jford.net)) / 公路路牌风格博客主题 · ★0 · forks 0 · updated 2026-11-16
 - [Sketchbook](https://github.com/fayazara/sketchbook) - Field-notebook personal-site theme on EmDash + Astro / 田野笔记本风格个人站主题 · ★13 · forks 0 · updated 2026-11-19
+- [Flyleaf](https://github.com/plumbral/emdash-theme-flyleaf) - Minimalist reading-focused EmDash blog theme ([demo](https://blog.plumbral.com)) / 极简阅读向博客主题
+- [Vesper](https://github.com/astronomic-dev/vesper) - Free Astro personal blog/portfolio theme with an EmDash content source ([demo](https://astronomic.dev/themes/vesper)) / 免费个人博客/作品集主题（可选 EmDash 内容源）
 
 ### Deploy & Stack Starters / 部署与技术栈脚手架
 
@@ -166,6 +170,9 @@ Source: [emdash monorepo `templates/`](https://github.com/emdash-cms/emdash/tree
 - [Baseline starter](https://github.com/Vermeulen-Solutions/baseline) - Agent-first Astro + EmDash starter: design tokens, component quarantine, brief-to-launch / Agent 优先起步模板：设计 token、组件隔离、从 brief 到上线 · ★4 · forks 0 · updated 2026-11-23
 - [Himlio site](https://github.com/Walter-Co-AB/himlio-site) - Customer-site platform starter: `@himlio/site` runtime plus default design / 客户站平台起步：运行时包 + 默认设计 · ★0 · forks 0 · updated 2026-11-22
 - [emdash-railway (railhost)](https://github.com/railhost/emdash-railway) - Railway EmDash on Postgres with a locked setup wizard and tested updates ([deploy](https://railway.com/deploy/emdash-cms)) / Railway 模板：Postgres、锁定安装向导与自动更新 · ★0 · forks 0 · updated 2026-10-13
+- [railway-template-emdash (tech-progress)](https://github.com/tech-progress/railway-template-emdash) - Railway EmDash 1.6 blog behind a pinned Caddy gateway / Railway 模板：锁定版本的 Caddy + EmDash 博客
+- [astro-emdash-famiami](https://github.com/yarnetsky/astro-emdash-famiami) - Marketing + blog + docs starter for Dokploy (SQLite + R2) / Dokploy 营销/博客/文档起步（SQLite + R2）
+- [Emdash Plat](https://github.com/FengHuaworker/Emdash-Plat) - Multi-tenant EmDash blogs on Workers: register a subdomain and get a site ([live](https://yerinblog.cc.cd)) / 多租户博客平台：注册子域即建站
 
 PRs welcome / 欢迎投稿.
 
