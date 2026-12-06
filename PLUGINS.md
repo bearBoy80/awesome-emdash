@@ -85,6 +85,7 @@ Shipped in the [emdash monorepo `packages/plugins`](https://github.com/emdash-cm
 - [SEOdash](https://github.com/stevenorechow/seodash) - SEO score, content analysis, structured data, and instant indexing (`seodash`) / SEO 评分、内容分析、结构化数据与即时收录 · ★2 · forks 0 · updated 2026-11-24
 - [Cookieless Analytics](https://github.com/infinitnet/cookieless-analytics) - Self-hosted cookieless analytics plugin (`@infinitnet/cookieless-analytics`) / 自托管无 Cookie 分析插件 · ★4 · forks 2 · updated 2026-11-29
 - [emdash-geo](https://github.com/noelserdna/emdash-geo) - GEO/SEO: Markdown content negotiation, `llms.txt`, and AI-agent readability (`emdash-geo`) / GEO/SEO：Markdown 内容协商、llms.txt 与 AI 可读性 · ★0 · forks 0 · updated 2026-11-30
+- [SEO Toolkit](https://github.com/diverstage/emdash-plugin-seo-toolkit) - Sandboxed SEO scoring for EN/JA, no outbound network (`seo-toolkit`, [registry](https://plugins.emdashcms.com/plugins/@diverstage.bsky.social/seo-toolkit)) / 沙箱 SEO 评分（英/日，无外网）
 
 ### Email & Forms / 邮件与表单
 
@@ -136,6 +137,9 @@ Shipped in the [emdash monorepo `packages/plugins`](https://github.com/emdash-cm
 - [ChatEase Contact Form](https://github.com/bagooon/emdash-chatease-contact-form) - Contact form that posts to a ChatEase board (`@bagooon/chatease-emdash-form`) / 提交到 ChatEase 聊天板的联系表单 · ★0 · forks 0 · updated 2026-11-08
 - [emdash-newsletter](https://github.com/ryanedick/emdash-newsletter) - beehiiv-style newsletters: list, campaigns, segments, A/B, SMTP/Resend/SES / 自托管 newsletter：订阅、活动、分段、A/B 与多发信渠道 · ★0 · forks 0 · updated 2026-11-11
 - [emdash-resend-kit](https://github.com/theserverlessdev/emdash-resend-kit) - Resend provider plus delivery log, webhooks, and suppression list / Resend：发信、投递日志、webhook 与抑制名单 · ★0 · forks 0 · updated 2026-11-24
+- [emdash-plugin-waitlist](https://github.com/wallforfry/emdash-plugin-waitlist) - Double opt-in waitlist: Astro integration, form block, and admin (`emdash-plugin-waitlist`) / 二次确认候补名单（Astro 集成、表单区块、后台）
+- [emdash-contact-mail](https://github.com/EndBearing/emdash-contact-mail) - Contact forms that email you and store nothing (Turnstile, honeypot) / 联系表单只发信、不落库（Turnstile、蜜罐）
+- [Formdash](https://github.com/vuenice/formdash) - Drag-and-drop form builder with conditional and multi-step forms (`@formdash/core`) / 拖拽表单构建（条件逻辑、多步表单）
 
 ### Commerce / 电商
 
@@ -172,6 +176,11 @@ Shipped in the [emdash monorepo `packages/plugins`](https://github.com/emdash-cm
 - [RedeemID](https://github.com/webmultipliers/redeemid-emdash) - Shopify storefront, cart, checkout, accounts, and paywalls (`@redeemid/emdash`) / Shopify 店面、结账、会员与付费墙 · ★0 · forks 0 · updated 2026-11-24
 - [emdash-memberships](https://github.com/ryanedick/emdash-membership) - Magic-link members, Stripe plans, trials, coupons, revenue reports / 会员：魔法链接、Stripe 套餐、试用、优惠券与收入报表 · ★0 · forks 0 · updated 2026-11-11
 - [emdash-plugin-paystack](https://github.com/alexasomba/emdash-plugin-paystack) - Sandboxed Paystack checkout for DashCommerce Core (`emdash-plugin-paystack`) / DashCommerce 的 Paystack 沙箱结账 · ★1 · forks 0 · updated 2026-11-22
+- [Niaga Commerce](https://github.com/baguskto/emdash-niaga-commerce) - Indonesia store: products, variants, stock, cart, checkout, orders (`emdash-niaga-commerce`) / 印尼电商：商品、规格、库存、购物车与结账
+- [Niaga Payments Mayar](https://github.com/baguskto/emdash-niaga-payment-mayar) - Mayar QRIS, virtual accounts, and e-wallets for Niaga (`emdash-niaga-payment-mayar`) / Niaga 的 Mayar 支付（QRIS、VA、电子钱包）
+- [Niaga Shipping Biteship](https://github.com/baguskto/emdash-niaga-shipping-biteship) - Biteship live courier rates, booking, labels, and tracking (`emdash-niaga-shipping-biteship`) / Niaga 的 Biteship 物流（运费、下单、面单、轨迹）
+- [Niaga Autoprint](https://github.com/baguskto/emdash-niaga-autoprint) - Shipping labels, invoices, and packing slips on a thermal printer (`emdash-niaga-autoprint`) / 面单/发票/装箱单自动打印
+- [Crossly](https://github.com/crossly-dev/crossly-emdash) - Embed live Crossly listings (`crossly-emdash`, [docs](https://crossly.net/docs/ref-embeds)) / 嵌入 Crossly 在售房源
 
 ### Engagement & Social / 互动与社交
 
@@ -233,6 +242,8 @@ Shipped in the [emdash monorepo `packages/plugins`](https://github.com/emdash-cm
 - [emdash-media-editor](https://github.com/joyce5438/emdash-media-editor) - Edit image alt text and captions from one admin page / 后台集中编辑图片 alt 与说明 · ★0 · forks 0 · updated 2026-11-04
 - [emdash-images](https://github.com/NimitzUA/emdash-images) - Server-side image pipeline: Astro service, Picture/PT image/gallery, cache warm-up (`@nimitzua/emdash-images`) / 服务端图片管线（Astro、Picture、缓存预热） · ★0 · forks 0 · updated 2026-11-04
 - [emdash-plugin-picture (NodeArt)](https://github.com/NodeArt/emdash-plugin-picture) - Responsive `<picture>` catalog with AVIF/PNG variants (`@nodeart/emdash-plugin-picture`) / 响应式 picture 图库（AVIF/PNG 变体） · ★0 · forks 0 · updated 2026-11-28
+- [emdash-plugin-retouche](https://github.com/wallforfry/emdash-plugin-retouche) - Retouch phone photos of drawings: white paper, contrast, sensible size / 修整手绘手机照片（白底、对比度、尺寸）
+- [R2 Files (gatilab)](https://github.com/gatilab/emdash-r2-files) - R2 media provider for ZIP/DOCX/CSV and sanitized SVG (`@gatilab/emdash-r2-files`) / R2 文件库：ZIP/DOCX/CSV 与消毒 SVG
 
 ### Content, Fields & Editor / 内容、字段与编辑器
 
@@ -289,6 +300,9 @@ Shipped in the [emdash monorepo `packages/plugins`](https://github.com/emdash-cm
 - [Content Approval](https://github.com/moorage-dev/moorage/tree/main/packages/plugin-approvals) - Publish becomes a request a second person approves or sends back with a note, including changes made over MCP (`@moorage/plugin-approvals`, [registry](https://plugins.emdashcms.com/plugins/@moorage.dev/approvals)) · ★2 · forks 0 · updated 2026-11-30
 - [Layervale](https://github.com/Layervale-page-builder/layervale) - Native drag-and-drop visual page builder for EmDash admin (`layervale`) / 原生可视化拖拽页面构建器 · ★0 · forks 0 · updated 2026-11-24
 - [Training CTA Card](https://github.com/mandeeps207/elec-training-training-cta-card) - Training-resource and call-to-action card block (`training-cta-card`) / 培训资源与 CTA 卡片区块 · ★0 · forks 0 · updated 2026-11-21
+- [emdash-plugin-reading-progress-bar](https://github.com/david-macias/emdash-plugin-reading-progress-bar) - Tiny floating article progress bar, no tracking / 文章阅读进度条（无追踪）
+- [Duplicate Entry](https://github.com/haradacreate-cloud/emdash-duplicate-entry) - Duplicate an entry as a draft, including fields, taxonomy, and media (`duplicate-entry`) / 一键复制条目为草稿（字段、分类、媒体）
+- [EmDash Builder](https://github.com/aburtocampos/emdash-builder) - Lightweight visual page builder in admin (`@aburto/emdash-builder`, MVP) / 轻量可视化页面构建器（MVP）
 
 ### Accessibility, Privacy & Security / 无障碍、隐私与安全
 
@@ -323,6 +337,7 @@ Shipped in the [emdash monorepo `packages/plugins`](https://github.com/emdash-cm
 - [emdash-schema-i18n](https://github.com/NimitzUA/emdash-schema-i18n) - Localize collection/field/block labels in the EmDash admin UI / 后台本地化集合、字段与区块标签 · ★0 · forks 0 · updated 2026-10-18
 - [LangRelay](https://github.com/langrelay/emdash) - Push live-page changes to LangRelay for translation (`@langrelay/emdash-plugin`) / 把已发布页变更推到 LangRelay 做翻译 · ★0 · forks 0 · updated 2026-11-07
 - [Eventual RSVP Locales](https://github.com/Vermeulen-Solutions/eventual-rsvp-locales) - Translation packs and message runtime for Eventual RSVP plugins (`@vermeulen.solutions/eventual-locales`) / Eventual RSVP 插件的翻译包与消息运行时 · ★0 · forks 0 · updated 2026-11-25
+- [plugin-emdash-translator](https://github.com/mohamedelbachir/plugin-emdash-translator) - Field-by-field DeepL translation into other locales / 按字段用 DeepL 翻译到其他语言
 
 ### Integrations & Notifications / 集成与通知
 
@@ -359,6 +374,9 @@ Shipped in the [emdash monorepo `packages/plugins`](https://github.com/emdash-cm
 - [modo-liga](https://github.com/noelserdna/emdash-modo-liga) - Fail over Cloudflare sites in Spain during LaLiga blocks (`emdash-modo-liga`) / 西甲封锁期间把站点切到 Netlify 镜像 · ★0 · forks 0 · updated 2026-11-30
 - [LeadConnector](https://github.com/hansakoch/emdash-leadconnector) - Share entries to GoHighLevel Social Planner from the editor (`leadconnector`) / 从编辑器把条目发到 GoHighLevel Social Planner · ★0 · forks 0 · updated 2026-11-15
 - [Flux Importer](https://github.com/FluxImporter/emdash) - Import CSV, JSON, XML, Excel, and URL feeds with mapping, dry-run, and rollback (`@fluximporter/emdash`) / 导入 CSV/JSON/XML/Excel 与 URL 订阅（映射、试运行、回滚） · ★0 · forks 0 · updated 2026-11-30
+- [Kitful](https://github.com/Kitful/emdash-plugin-kitful) - Publish Kitful SEO articles as posts (`kitful`, [docs](https://kitful.ai/docs/integrations/emdash)) / 把 Kitful SEO 文章发成帖子
+- [Agent Gift](https://github.com/MakikoOhashi/emdash-agent-gift) - JSON-LD signpost that hides a gift for visiting AI agents (`agent-gift`, [registry](https://plugins.emdashcms.com/plugins/@makikoohashi.bsky.social/agent-gift)) / 给来访 AI Agent 的 JSON-LD 礼物路标
+- [emdash-markdown-import](https://github.com/BennyThink/emdash-markdown-import) - Import Markdown as editable drafts (`emdash-markdown-import`) / 把 Markdown 导入为可编辑草稿
 
 ### Learning & Verticals / 学习与垂直领域
 
@@ -381,6 +399,8 @@ Shipped in the [emdash monorepo `packages/plugins`](https://github.com/emdash-cm
 - [Learnomy](https://github.com/wbcomdesigns/emdash-learnomy) - Free courses, lessons, enrollment, progress, and quizzes (`@wbcomdesigns/learnomy`) / 免费课程：课时、报名、进度与测验 · ★1 · forks 0 · updated 2026-11-16
 - [Eventual RSVP Core](https://github.com/Vermeulen-Solutions/eventual-rsvp-core) - Native events: rich text, recurrence, feeds (`@vermeulen.solutions/eventual`) / 原生活动：富文本、重复日程与订阅 · ★5 · forks 0 · updated 2026-11-26
 - [Eventual RSVP Registrations](https://github.com/Vermeulen-Solutions/eventual-rsvp-registrations) - Event signup, waitlist, reminders, and door list (`@vermeulen.solutions/eventual-attendance`) / 活动报名：候补、提醒与签到名单 · ★0 · forks 0 · updated 2026-11-26
+- [Japan Business Calendar](https://github.com/haradacreate-cloud/emdash-japan-business-calendar) - Japan holidays and shop hours, with `openingHours` JSON-LD (`japan-business-calendar`) / 日本祝日与营业时间（含 openingHours JSON-LD）
+- [movies-tv-manager](https://github.com/aflamrip/emdash/tree/main/plugins/movies-tv-manager) - Movies/TV JSON-LD, ElCinema import, and series manager (`@ma3ak/movies-tv-manager`) / 影视 JSON-LD、ElCinema 导入与剧集管理
 
 ### Auth & Identity / 认证与身份
 
@@ -391,6 +411,7 @@ Shipped in the [emdash monorepo `packages/plugins`](https://github.com/emdash-cm
 - [emdash-auth-discord](https://github.com/leCielEtoile/emdash-auth-discord) - Discord OAuth login gated to a guild, with role sync / Discord OAuth 登录（限定服务器成员并同步角色） · ★1 · forks 0 · updated 2026-11-28
 - [emdash-admin-login-classic](https://github.com/marks-zyz/emdash-admin-login-classic) - WordPress-style email/password admin sign-in (passkeys still work) / WordPress 风格后台邮箱密码登录（Passkey 仍可用） · ★1 · forks 0 · updated 2026-11-24
 - [auth-atproto-subscriber](https://github.com/publicdomainrelay/auth-atproto-subscriber) - Identity-only Atmosphere/atproto login for Subscribers (`@publicdomainrelay/auth-atproto-subscriber`) / Atmosphere 仅身份登录（Subscriber） · ★0 · forks 0 · updated 2026-11-07
+- [emdash-auth-oidc](https://github.com/hogsim/emdash-auth-oidc) - Generic OpenID Connect login (PKCE, JWKS, groups to roles) / 通用 OIDC 登录（PKCE、JWKS、组映射角色）
 
 ### Admin UI / 后台界面
 
@@ -405,6 +426,7 @@ Shipped in the [emdash monorepo `packages/plugins`](https://github.com/emdash-cm
 - [emdash-ai-search](https://github.com/theweekendprojects/emdash-ai-search) - Drop-in AI search + chat via Cloudflare AI Search / Cloudflare AI Search 搜索与对话 · ★0 · forks 0 · updated 2026-10-01
 - [emdash-rag](https://github.com/theweekendprojects/emdash-rag) - Semantic search + RAG chat (Workers AI / Vectorize or sandboxed REST) / 语义搜索与 RAG 对话 · ★0 · forks 0 · updated 2026-09-17
 - [jp-search](https://github.com/Ghost3nexus/emdash-jp-search) - Japanese bigram site search for the Node platform (no SQLite FTS5) / Node 平台日语站点搜索（自建 bigram 索引） · ★0 · forks 0 · updated 2026-10-26
+- [emdash-algolia](https://github.com/emilpriver/emdash-algolia) - Index published entries in Algolia and search them from server code / 把已发布条目同步到 Algolia 并从服务端检索
 
 ### Plugin Suites / 插件合集
 
@@ -466,6 +488,30 @@ Shipped in the [emdash monorepo `packages/plugins`](https://github.com/emdash-cm
   - [review-link](https://github.com/BorislavHr/emdash-plugins/tree/main/packages/review-link) - Long-lived private draft link for reviewers without admin (`@borislavhr/emdash-plugin-review-link`) / 给无后台账号审阅者的长期草稿链接
   - [discord](https://github.com/BorislavHr/emdash-plugins/tree/main/packages/discord) - Discord post on first publish, with retries and an hourly cap (`@borislavhr/emdash-plugin-discord`) / 首次发布时发 Discord（重试与每小时上限）
   - [indexnow](https://github.com/BorislavHr/emdash-plugins/tree/main/packages/indexnow) - IndexNow on publish, unpublish, and delete from the live site (`@borislavhr/emdash-plugin-indexnow`) / 线上站发布/下线/删除时推送 IndexNow
+- [cherwell-studio/emdash-plugins](https://github.com/cherwell-studio/emdash-plugins) - Affiliate, CRM, memberships, newsletter, short links, and Plausible (`@cherwell/*`) / 联盟、CRM、会员、newsletter、短链与 Plausible 插件合集
+  - [affiliates](https://github.com/cherwell-studio/emdash-plugins/tree/main/plugins/affiliates) - Awin, CJ, Impact and travel-network affiliate links (`@cherwell/emdash-affiliates`) / 联盟链接（Awin、CJ、Impact 等）
+  - [crm](https://github.com/cherwell-studio/emdash-plugins/tree/main/plugins/crm) - Organisations, people, and roles (`@cherwell/emdash-crm`) / 组织、联系人与角色
+  - [memberships](https://github.com/cherwell-studio/emdash-plugins/tree/main/plugins/memberships) - Membership terms, renewals, and lapses on Cherwell CRM (`@cherwell/emdash-memberships`) / 会员期限、续费与失效
+  - [newsletter](https://github.com/cherwell-studio/emdash-plugins/tree/main/plugins/newsletter) - Consent-first newsletter: double opt-in, topics, batched campaigns (`@cherwell/emdash-newsletter`) / 同意优先 newsletter（二次确认、主题、批量活动）
+  - [plausible](https://github.com/cherwell-studio/emdash-plugins/tree/main/plugins/plausible) - First-party Plausible script and admin reports (`@cherwell/emdash-plausible`) / 自有域名 Plausible 脚本与后台报表
+  - [shortlinks](https://github.com/cherwell-studio/emdash-plugins/tree/main/plugins/shortlinks) - Short links and QR codes without tracking cookies (`@cherwell/emdash-shortlinks`) / 短链与二维码（无追踪 Cookie）
+- [matterandmotion/emdash-plugins](https://github.com/matterandmotion/emdash-plugins) - Payments, readers, series, feeds, notify, likes, bookmarks, and releases (`@matterandmotion/emdash-*`) / 支付、读者账号、系列、订阅、通知与互动插件合集
+  - [payments](https://github.com/matterandmotion/emdash-plugins/tree/main/packages/payments) - Stripe, Patreon, and Ko-fi supporter access (`@matterandmotion/emdash-payments`) / Stripe/Patreon/Ko-fi 支持者权限
+  - [readers](https://github.com/matterandmotion/emdash-plugins/tree/main/packages/readers) - Email-link reader accounts (`@matterandmotion/emdash-readers`) / 邮箱魔法链接读者账号
+  - [series](https://github.com/matterandmotion/emdash-plugins/tree/main/packages/series) - Series and chapters with prev/next and JSON-LD (`@matterandmotion/emdash-series`) / 系列与章节（上下篇、结构化数据）
+  - [engagement](https://github.com/matterandmotion/emdash-plugins/tree/main/packages/engagement) - Likes, view counts, and top lists (`@matterandmotion/emdash-engagement`) / 点赞、浏览与排行
+  - [feeds](https://github.com/matterandmotion/emdash-plugins/tree/main/packages/feeds) - RSS 2.0, Atom, and JSON Feed builders (`@matterandmotion/emdash-feeds`) / RSS/Atom/JSON Feed
+  - [notify](https://github.com/matterandmotion/emdash-plugins/tree/main/packages/notify) - Email subscribers on publish, with double opt-in (`@matterandmotion/emdash-notify`) / 发布时邮件通知（二次确认）
+  - [bookmarks](https://github.com/matterandmotion/emdash-plugins/tree/main/packages/bookmarks) - Bookmarks, continue-reading, and follows (`@matterandmotion/emdash-bookmarks`) / 书签、继续阅读与关注
+  - [releases](https://github.com/matterandmotion/emdash-plugins/tree/main/packages/releases) - Release schedules and early access (`@matterandmotion/emdash-releases`) / 发布排期与抢先阅读
+- [emdashJetpack](https://github.com/emdashJetpack/emdashjetpack) - Growth suite: analytics, CRM, link monitor, newsletter, memberships, social, AI (`@emdashjetpack/*`) / 增长合集：分析、CRM、链接巡检、newsletter、会员、社交与 AI
+  - [core](https://github.com/emdashJetpack/emdashjetpack/tree/main/packages/core) - Analytics beacon and related posts (`emdashjetpack`) / 分析信标与相关文章
+  - [crm](https://github.com/emdashJetpack/emdashjetpack/tree/main/packages/crm) - Lead capture with declared storage (`@emdashjetpack/crm`) / 线索采集（声明式存储）
+  - [link-monitor](https://github.com/emdashJetpack/emdashjetpack/tree/main/packages/link-monitor) - Link catalog and scheduled checks (`@emdashjetpack/link-monitor`) / 链接目录与定时巡检
+  - [newsletter](https://github.com/emdashJetpack/emdashjetpack/tree/main/packages/newsletter) - Double opt-in lists via host email (`@emdashjetpack/newsletter`) / 二次确认邮件列表
+  - [memberships](https://github.com/emdashJetpack/emdashjetpack/tree/main/packages/memberships) - Memberships (`@emdashjetpack/memberships`) / 会员
+  - [social](https://github.com/emdashJetpack/emdashjetpack/tree/main/packages/social) - Social sharing (`@emdashjetpack/social`) / 社交分享
+  - [ai](https://github.com/emdashJetpack/emdashjetpack/tree/main/packages/ai) - AI helpers (`@emdashjetpack/ai`) / AI 辅助
 
 PRs welcome / 欢迎投稿.
 

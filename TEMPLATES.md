@@ -109,6 +109,7 @@ Source: [emdash monorepo `templates/`](https://github.com/emdash-cms/emdash/tree
 - [Masthead](https://github.com/ondelva/astro-theme-masthead) - Newspaper-style news theme ([demo](https://masthead-free.ondelva.com)) / 报纸风格新闻主题 · ★12 · forks 3 · updated 2026-10-29
 - [emdash-site-blog-starter](https://github.com/WellDunDun/emdash-site-blog-starter) - AI-ready marketing + blog starter (D1/R2, search, RSS, modular blocks) / 营销站 + 博客起步模板（D1/R2、搜索、RSS、模块化区块） · ★0 · forks 0 · updated 2026-11-05
 - [emdash-blog-ja](https://github.com/okinako-chan/emdash-blog-ja) - Japanese blog template from official blog-cloudflare (copy, dates, wrap, fonts) / 面向日语的博客模板（基于官方 blog-cloudflare） · ★0 · forks 0 · updated 2026-11-01
+- [ECMS](https://github.com/mhmmtkrmn99-blip/ECMS) - Bilingual EN/TR publishing starter: editor, menus, widgets, search, SEO (`ecms`) / 英/土双语发布起步模板（编辑器、菜单、搜索、SEO）
 
 ### Marketing & Landing / 营销与落地页
 
@@ -117,6 +118,8 @@ Source: [emdash monorepo `templates/`](https://github.com/emdash-cms/emdash/tree
 - [emdash-cms-template (hyasynth)](https://github.com/hyasynth-ai/emdash-cms-template) - Cloudflare marketing site + `/blog` on one design system (D1/R2/KV) / 营销站 + 博客起步模板（同一套设计系统） · ★1 · forks 0 · updated 2026-11-04
 - [voidsite](https://github.com/taraxvoid/voidsite) - Small-business conversion starter on Cloudflare Workers (D1/R2/KV) / 小企业转化向起步模板（Workers） · ★0 · forks 0 · updated 2026-11-30
 - [Astronomic Starter](https://github.com/astronomic-dev/astronomic-starter) - Free Astro + EmDash product-site starter with blog and guides ([site](https://astronomic.dev/themes/starter)) / 免费产品站起步模板（博客与指南） · ★0 · forks 0 · updated 2026-11-20
+- [NuuStudio Brochure](https://github.com/nuulabhq-sandbox/nuustudio-starter-emdash) - Brochure starter with NuuStudio visual builder on Workers or Node / 宣传册起步：NuuStudio 可视化构建（Workers 或 Node）
+- [emdash-panel-starter](https://github.com/Gho-stt/emdash-panel-starter) - Client-site starter: Polish admin, live edit, preview plugin, Node/VPS / 客户站起步：波兰语后台、现场编辑、预览插件（Node/VPS）
 
 ### Portfolio & Personal / 作品集与个人站
 
@@ -129,6 +132,7 @@ Source: [emdash monorepo `templates/`](https://github.com/emdash-cms/emdash/tree
 - [Biolink](https://github.com/bitdoze/emdash-biolink-theme) - Link-in-bio theme: profile, socials, reorderable blocks, per-page theming (Workers + D1/R2) / Link-in-bio 主题：主页、社交、可排序区块、每页主题 · ★1 · forks 0 · updated 2026-10-01
 - [blogfolio](https://github.com/riipandi/blogfolio) - EmDash Blogfolio: visual portfolio + blog (sandbox-workerd) / EmDash 作品集 + 博客模板 · ★1 · forks 1 · updated 2026-10-20
 - [emdash-agent-ready (ai-rio)](https://github.com/ai-rio/emdash-agent-ready) - Portfolio starter with MCP, A2A, discovery files, and `llms.txt` / Agent 可读作品集起步模板（MCP、A2A、llms.txt） · ★0 · forks 0 · updated 2026-11-25
+- [martylouis.com starter](https://github.com/martylouis/martylouis.com) - Client monorepo starter: Astro + EmDash + Cloudflare ([live](https://www.martylouis.com)) / 客户 monorepo 起步模板
 
 ### Commerce & Business / 电商与商业
 
@@ -155,6 +159,8 @@ Source: [emdash monorepo `templates/`](https://github.com/emdash-cms/emdash/tree
 - [Sketchbook](https://github.com/fayazara/sketchbook) - Field-notebook personal-site theme on EmDash + Astro / 田野笔记本风格个人站主题 · ★14 · forks 0 · updated 2026-11-19
 - [Flyleaf](https://github.com/plumbral/emdash-theme-flyleaf) - Minimalist reading-focused EmDash blog theme ([demo](https://blog.plumbral.com)) / 极简阅读向博客主题 · ★1 · forks 0 · updated 2026-11-28
 - [Vesper](https://github.com/astronomic-dev/vesper) - Free Astro personal blog/portfolio theme with an EmDash content source ([demo](https://astronomic.dev/themes/vesper)) / 免费个人博客/作品集主题（可选 EmDash 内容源） · ★0 · forks 0 · updated 2026-11-26
+- [Fluent 2](https://github.com/cherryfops/emdash-fluent2) - Publishing theme on Microsoft Fluent 2 (articles, docs, landing layouts) / Fluent 2 发布主题（长文、文档、落地页布局）
+- [Serein](https://github.com/hiyouli/serein) - Quiet low-saturation Cloudflare blog theme (`emdash-serein-theme`, [live](https://www.hiyouli.com)) / 低饱和极简博客主题
 
 ### Deploy & Stack Starters / 部署与技术栈脚手架
 
@@ -173,6 +179,11 @@ Source: [emdash monorepo `templates/`](https://github.com/emdash-cms/emdash/tree
 - [railway-template-emdash (tech-progress)](https://github.com/tech-progress/railway-template-emdash) - Railway EmDash 1.6 blog behind a pinned Caddy gateway / Railway 模板：锁定版本的 Caddy + EmDash 博客 · ★0 · forks 0 · updated 2026-11-23
 - [astro-emdash-famiami](https://github.com/yarnetsky/astro-emdash-famiami) - Marketing + blog + docs starter for Dokploy (SQLite + R2) / Dokploy 营销/博客/文档起步（SQLite + R2） · ★0 · forks 0 · updated 2026-11-30
 - [Emdash Plat](https://github.com/FengHuaworker/Emdash-Plat) - Multi-tenant EmDash blogs on Workers: register a subdomain and get a site ([live](https://yerinblog.cc.cd)) / 多租户博客平台：注册子域即建站 · ★1 · forks 0 · updated 2026-11-21
+- [emdash-uikit-xano](https://github.com/persephonepunch/emdash-uikit-xano) - UIkit blocks themed from CRM Sync, plus Xano list/form blocks on Workers / UIkit 区块起步（CRM Sync 品牌 + Xano 列表/表单）
+
+### Vertical / Industry / 垂直行业
+
+- [EmDash Webcomic Kit](https://github.com/matterandmotion/emdash-webcomic-kit) - Webcomic starter: reader, archives, early access, Stripe/Patreon/Ko-fi / 条漫起步：阅读器、归档、抢先阅读与支持者支付
 
 PRs welcome / 欢迎投稿.
 

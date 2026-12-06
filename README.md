@@ -99,6 +99,9 @@ PRs welcome / 欢迎投稿 — see [PLUGINS.md](./PLUGINS.md) and [CONTRIBUTING.
 - [emdash-for-google-sites](https://github.com/ErycTheGreat/emdash-for-google-sites) - Put an EmDash blog on a Google Sites domain via a Cloudflare Worker / 经 Worker 给 Google Sites 域名挂上 EmDash 博客
 - [ghost-to-emdash](https://github.com/cedricgodart/ghost-to-emdash) - Scripts to migrate a Ghost site to EmDash (posts, pages, tags, URLs) / 把 Ghost 站点迁到 EmDash（文章、页面、标签、URL）
 - [emdash-plugin-size-bench](https://github.com/dinkuskit/emdash-plugin-size-bench) - Benchmark sandboxed plugin load cost (cold/warm isolate, memory) / 沙箱插件体积与加载开销基准
+- [emdash-schema-kit](https://github.com/bbtgnn/emdash-schema-kit) - Code-first TypeScript schema definitions and checksummed migrations (`@bbtgnn/emdash-schema-kit`) / 代码优先 schema 定义与校验和迁移
+- [emdash-client-guide-kit](https://github.com/matterandmotion/emdash-client-guide-kit) - Kit for coding agents to write a private Starlight guide per EmDash client site / 给 Agent 写客户站私有 Starlight 指南的工具包
+- [emdash-client-guide-example](https://github.com/matterandmotion/emdash-client-guide-example) - Public Halden guide built with the kit ([live](https://emdash-guide-example.matterandmotion.studio)) / 工具包公开示例指南
 
 PRs welcome / 欢迎投稿.
 
@@ -113,6 +116,9 @@ PRs welcome / 欢迎投稿.
 - [emdash-cms-mcp-ai-helper](https://github.com/probir-sarkar/emdash-cms-mcp-ai-helper) - Field notes for driving an EmDash site over MCP (procedures and failure modes) / 用 MCP 操作 EmDash 的实操笔记（流程与踩坑）
 - [emdash-workshop](https://github.com/harshil1712/emdash-workshop) - CMS Conf 2026 hands-on: ship, automate, and extend EmDash / CMS Conf 2026 实操：上线、自动化与扩展
 - [cms-conf-emdash-workshop](https://github.com/harshil1712/cms-conf-emdash-workshop) - CMS Conf 2026 attendee guide as an EmDash site / CMS Conf 2026 学员指南站（EmDash 站点）
+- [coursweb/emdash](https://github.com/coursweb/emdash) - French tutorial for EmDash CMS ([live](https://cours-web.ch/emdash/)) / EmDash 法语教程
+- [emdash-code-website](https://github.com/jithinsk/emdash-code-website) - Docs for emdash-header-footer-code ([live](https://emdash-code.jithins.dev)) / header-footer-code 插件文档站
+- [emdash-claudecode-coderouter-pstack-dockersandboxes](https://github.com/stangler/emdash-claudecode-coderouter-pstack-dockersandboxes) - Notes for installing EmDash in Docker Sandboxes with Claude Code + CodeRouter / 在 Docker Sandboxes 里用 Claude Code + CodeRouter 安装 EmDash
 
 PRs welcome / 欢迎投稿.
 
@@ -250,6 +256,13 @@ Public sites built on EmDash. Source to browse — **not** reusable starters (th
 - [dmesg.app](https://github.com/BennyThink/Blog) - Self-hosted blog migrated from WordPress ([live](https://dmesg.app/)) / WordPress 迁入的自托管博客
 - [Creativico](https://github.com/aryusniardi/creativico-portfolio) - Creative talent portfolio on Astro + EmDash ([live](https://creativico-portfolio.aryusniardi15.workers.dev)) / 创意作品集
 - [Saccoccio & Associés](https://github.com/stonepower/saccoccio-site) - Notary office site in Manosque ([live](https://saccoccio-prod.lcollin.workers.dev)) / 马诺斯克公证处站点
+- [Fursamedia](https://github.com/digtivenetwork/Emdash-Fursamedia.id) - EmDash site for fursamedia.id ([live](https://fursamedia.id)) / fursamedia.id 站点
+- [Fursapedia](https://github.com/digtivenetwork/Emdash-Fursapedia.com) - Licensed-broker directory and education portal in Indonesia ([live](https://fursapedia.com)) / 印尼持牌经纪目录与教育门户
+- [Penang Japanese Church](https://github.com/PenangJapaneseChurch/website) - Church site on Astro + EmDash ([live](https://penang.japanesechurch.workers.dev)) / 槟城日本人教会站点
+- [socialweb-computer](https://github.com/publicdomainrelay/socialweb-computer-emdash) - Atmosphere/atproto OAuth EmDash site ([live](https://exec.fedfork.com)) / Atmosphere 登录的 EmDash 站点
+- [emdash-news-portal](https://github.com/primadesainweb/emdash-news-portal) - News portal on Astro + EmDash ([live](https://news.webdesgn.my.id)) / EmDash 新闻门户
+- [aflamrip/emdash](https://github.com/aflamrip/emdash) - Movies and TV catalog on EmDash ([live](https://emdash.aflamrip.workers.dev)) / 影视目录站
+- [Instituto Primo Capraro](https://github.com/gleguizamon/emdash-capraro-web) - School site migrating from WordPress ([live](https://emdash-capraro-web.instituto-primo-capraro.workers.dev)) / 学校站（WordPress 迁入中）
 
 PRs welcome / 欢迎投稿.
 
