@@ -87,6 +87,7 @@ Shipped in the [emdash monorepo `packages/plugins`](https://github.com/emdash-cm
 - [Cookieless Analytics](https://github.com/infinitnet/cookieless-analytics) - Self-hosted cookieless analytics plugin (`@infinitnet/cookieless-analytics`) / 自托管无 Cookie 分析插件 · ★8 · forks 2 · updated 2026-12-07
 - [emdash-geo](https://github.com/noelserdna/emdash-geo) - GEO/SEO: Markdown content negotiation, `llms.txt`, and AI-agent readability (`emdash-geo`) / GEO/SEO：Markdown 内容协商、llms.txt 与 AI 可读性 · ★0 · forks 0 · updated 2026-12-02
 - [SEO Toolkit](https://github.com/diverstage/emdash-plugin-seo-toolkit) - Sandboxed SEO scoring for EN/JA, no outbound network (`seo-toolkit`, [registry](https://plugins.emdashcms.com/plugins/@diverstage.bsky.social/seo-toolkit)) / 沙箱 SEO 评分（英/日，无外网） · ★0 · forks 0 · updated 2026-12-07
+- [ShareofAI Content Readiness](https://github.com/kprojectship/shareofai-integrations/tree/main/shareofai) - Local content-readiness checks for AI answers (`shareofai`) / 本地检查内容是否适合 AI 回答
 
 ### Email & Forms / 邮件与表单
 
@@ -141,6 +142,8 @@ Shipped in the [emdash monorepo `packages/plugins`](https://github.com/emdash-cm
 - [emdash-plugin-waitlist](https://github.com/wallforfry/emdash-plugin-waitlist) - Double opt-in waitlist: Astro integration, form block, and admin (`emdash-plugin-waitlist`) / 二次确认候补名单（Astro 集成、表单区块、后台） · ★1 · forks 0 · updated 2026-12-01
 - [emdash-contact-mail](https://github.com/EndBearing/emdash-contact-mail) - Contact forms that email you and store nothing (Turnstile, honeypot) / 联系表单只发信、不落库（Turnstile、蜜罐） · ★0 · forks 0 · updated 2026-12-03
 - [Formdash](https://github.com/vuenice/formdash) - Drag-and-drop form builder with conditional and multi-step forms (`@formdash/core`) / 拖拽表单构建（条件逻辑、多步表单） · ★0 · forks 0 · updated 2026-11-27
+- [emforms](https://github.com/aaharidy/emforms) - Native forms, surveys, and conversational forms with an inbox (`emforms`) / 原生表单、问卷与对话式表单（自带收件箱）
+- [emdash-plugin-comail](https://github.com/Work-Right/emdash-plugin-comail) - comail.at transport for magic links, invites, and `ctx.email.send()` (`emdash-plugin-comail`) / 用 comail.at 发信（魔法链接、邀请与插件邮件）
 
 ### Commerce / 电商
 
@@ -215,6 +218,7 @@ Shipped in the [emdash monorepo `packages/plugins`](https://github.com/emdash-cm
 - [EmDash To Bluesky](https://github.com/RieTamura/EmDash-To-Bluesky) - Share a post on Bluesky once when first published (`bluesky-share`) / 首次发布时同步到 Bluesky · ★0 · forks 1 · updated 2026-12-04
 - [emdash-plugin-bluesky (david-macias)](https://github.com/david-macias/emdash-plugin-bluesky) - Embed a Bluesky feed or post (public API, cached) / 嵌入 Bluesky 动态或单帖（公开 API，带缓存） · ★0 · forks 0 · updated 2026-12-02
 - [EmDash To Discord](https://github.com/RieTamura/EmDash-To-Discord) - Share a post card to Discord once when first published (`discord-share`) / 首次发布时把卡片发到 Discord · ★0 · forks 0 · updated 2026-12-04
+- [Respectify](https://github.com/Respectify/respectify-emdash) - Comment coaching: tell writers what is wrong and let them revise (`@respectify/emdash`, [respectify.ai](https://respectify.ai)) / 评论辅导：指出问题并让作者改后再发
 
 ### Media & Galleries / 媒体与图库
 
@@ -245,6 +249,7 @@ Shipped in the [emdash monorepo `packages/plugins`](https://github.com/emdash-cm
 - [emdash-plugin-picture (NodeArt)](https://github.com/NodeArt/emdash-plugin-picture) - Responsive `<picture>` catalog with AVIF/PNG variants (`@nodeart/emdash-plugin-picture`) / 响应式 picture 图库（AVIF/PNG 变体） · ★0 · forks 0 · updated 2026-11-28
 - [emdash-plugin-retouche](https://github.com/wallforfry/emdash-plugin-retouche) - Retouch phone photos of drawings: white paper, contrast, sensible size / 修整手绘手机照片（白底、对比度、尺寸） · ★0 · forks 0 · updated 2026-12-03
 - [R2 Files (gatilab)](https://github.com/gatilab/emdash-r2-files) - R2 media provider for ZIP/DOCX/CSV and sanitized SVG (`@gatilab/emdash-r2-files`) / R2 文件库：ZIP/DOCX/CSV 与消毒 SVG · ★0 · forks 0 · updated 2026-12-01
+- [emdash-plugin-media-rotation](https://github.com/azydeco/emdash-plugin-media-rotation) - Schedule media replacements by date range (`@azydeco/emdash-plugin-media-rotation`) / 按日期范围轮换媒体
 
 ### Content, Fields & Editor / 内容、字段与编辑器
 
@@ -304,6 +309,7 @@ Shipped in the [emdash monorepo `packages/plugins`](https://github.com/emdash-cm
 - [emdash-plugin-reading-progress-bar](https://github.com/david-macias/emdash-plugin-reading-progress-bar) - Tiny floating article progress bar, no tracking / 文章阅读进度条（无追踪） · ★0 · forks 0 · updated 2026-12-07
 - [Duplicate Entry](https://github.com/haradacreate-cloud/emdash-duplicate-entry) - Duplicate an entry as a draft, including fields, taxonomy, and media (`duplicate-entry`) / 一键复制条目为草稿（字段、分类、媒体） · ★0 · forks 0 · updated 2026-12-02
 - [EmDash Builder](https://github.com/aburtocampos/emdash-builder) - Lightweight visual page builder in admin (`@aburto/emdash-builder`, MVP) / 轻量可视化页面构建器（MVP） · ★0 · forks 0 · updated 2026-11-29
+- [emdash-firmendaten](https://github.com/Seitzdominik/emdash-firmendaten) - Company legal data, hours, FAQ, and JSON-LD with `{undt.*}` placeholders (`emdash-firmendaten`) / 企业必填信息、营业时间、FAQ 与 JSON-LD 占位符
 
 ### Accessibility, Privacy & Security / 无障碍、隐私与安全
 
@@ -324,6 +330,7 @@ Shipped in the [emdash monorepo `packages/plugins`](https://github.com/emdash-cm
 - [site-gate](https://github.com/molyinc/emdash-plugin-site-gate) - Site-wide password lock or server-side 503 maintenance gate / 全站密码锁或服务端 503 维护门禁 · ★0 · forks 0 · updated 2026-11-06
 - [Privacy Choices (tagperfect)](https://github.com/tagperfect/emdash-plugin-consent) - Cookie banner, Consent Mode v2, and consent-gated GTM/GA4/Meta (`@tagperfect/emdash-plugin-consent`) / Cookie 横幅、Consent Mode v2 与按同意加载标签 · ★0 · forks 0 · updated 2026-12-02
 - [emdash-privacy](https://github.com/theweekendprojects/emdash-privacy) - Per-site GDPR/TDDDG cookie consent with c15t, Consent Mode v2, proof in D1 / 站点 Cookie 同意：c15t、Consent Mode v2、证据存 D1 · ★0 · forks 0 · updated 2026-11-26
+- [Edge Watch](https://github.com/ilicfilip/edge-watch) - Unofficial Cloudflare WAF blocked-request viewer in admin (`emdash-plugin-edge-watch`) / 非官方：在后台查看 Cloudflare 拦截了什么及原因
 
 ### Internationalization / 国际化
 
@@ -402,6 +409,8 @@ Shipped in the [emdash monorepo `packages/plugins`](https://github.com/emdash-cm
 - [Eventual RSVP Registrations](https://github.com/Vermeulen-Solutions/eventual-rsvp-registrations) - Event signup, waitlist, reminders, and door list (`@vermeulen.solutions/eventual-attendance`) / 活动报名：候补、提醒与签到名单 · ★0 · forks 0 · updated 2026-11-26
 - [Japan Business Calendar](https://github.com/haradacreate-cloud/emdash-japan-business-calendar) - Japan holidays and shop hours, with `openingHours` JSON-LD (`japan-business-calendar`) / 日本祝日与营业时间（含 openingHours JSON-LD） · ★0 · forks 0 · updated 2026-12-02
 - [movies-tv-manager](https://github.com/aflamrip/emdash/tree/main/plugins/movies-tv-manager) - Movies/TV JSON-LD, ElCinema import, and series manager (`@ma3ak/movies-tv-manager`) / 影视 JSON-LD、ElCinema 导入与剧集管理 · ★0 · forks 0 · updated 2026-12-05
+- [emdash-plugin-gathering](https://github.com/Work-Right/emdash-plugin-gathering) - Invite-only gatherings: atproto login, waitlist, RSVP form, and broadcasts (`emdash-plugin-gathering`) / 邀请制活动：atproto 登录、候补、报名表与广播
+- [lukurauha shelf](https://github.com/Yusaku01/lukurauha-shelf) - Paged reading shelf for long Markdown (`@lukurauha/shelf`, [docs](https://shelf.lukurauha.me)) / 长文分页阅读架
 
 ### Auth & Identity / 认证与身份
 
@@ -413,6 +422,7 @@ Shipped in the [emdash monorepo `packages/plugins`](https://github.com/emdash-cm
 - [emdash-admin-login-classic](https://github.com/marks-zyz/emdash-admin-login-classic) - WordPress-style email/password admin sign-in (passkeys still work) / WordPress 风格后台邮箱密码登录（Passkey 仍可用） · ★1 · forks 0 · updated 2026-12-04
 - [auth-atproto-subscriber](https://github.com/publicdomainrelay/auth-atproto-subscriber) - Identity-only Atmosphere/atproto login for Subscribers (`@publicdomainrelay/auth-atproto-subscriber`) / Atmosphere 仅身份登录（Subscriber） · ★0 · forks 0 · updated 2026-11-07
 - [emdash-auth-oidc](https://github.com/hogsim/emdash-auth-oidc) - Generic OpenID Connect login (PKCE, JWKS, groups to roles) / 通用 OIDC 登录（PKCE、JWKS、组映射角色） · ★0 · forks 0 · updated 2026-12-05
+- [emdash-plugin-password-auth (VUXXE)](https://github.com/VUXXE/emdash-plugin-password-auth) - Two-stage PBKDF2 email/password auth for Workers Free (`emdash-plugin-password-auth`) / 两段 PBKDF2 邮箱密码登录（适配 Workers 免费套餐 CPU）
 
 ### Admin UI / 后台界面
 
@@ -421,6 +431,7 @@ Shipped in the [emdash monorepo `packages/plugins`](https://github.com/emdash-cm
 - [emdash-updater](https://github.com/swissky/emdash-updater) - One-click EmDash update from admin, with undo / 后台一键更新 EmDash（可撤销） · ★46 · forks 1 · updated 2026-11-02
 - [pi-durable](https://github.com/dinkuskit/pi-durable) - Serverless Pi Durable agent beside the EmDash site (`@dinkuskit/pi-durable`) / 在站点旁跑 Pi Durable Agent · ★0 · forks 0 · updated 2026-11-30
 - [openclaw](https://github.com/dinkuskit/openclaw) - Connect OpenClaw agents to admin with Block Kit approvals (`@dinkuskit/openclaw`) / 把 OpenClaw Agent 接到后台（Block Kit 审批） · ★1 · forks 0 · updated 2026-11-11
+- [emdash-assistant](https://github.com/danielbodnar/emdash-assistant) - In-admin AI chat that drafts, publishes, and uses MCP/tools (`emdash-assistant`) / 后台 AI 对话：起草、发布与 MCP/工具
 
 ### Search / 搜索
 
@@ -513,6 +524,12 @@ Shipped in the [emdash monorepo `packages/plugins`](https://github.com/emdash-cm
   - [memberships](https://github.com/emdashJetpack/emdashjetpack/tree/main/packages/memberships) - Memberships (`@emdashjetpack/memberships`) / 会员
   - [social](https://github.com/emdashJetpack/emdashjetpack/tree/main/packages/social) - Social sharing (`@emdashjetpack/social`) / 社交分享
   - [ai](https://github.com/emdashJetpack/emdashjetpack/tree/main/packages/ai) - AI helpers (`@emdashjetpack/ai`) / AI 辅助
+- [Acta EmDash Plugins](https://github.com/vantages-ai/acta-emdash-plugins) - First-party Acta Governance suite: seals, radar, steward, remix, calculators (`@vantages/acta-*`, [vantages.app](https://vantages.app/plugins)) / Acta 治理五件套
+  - [acta-seals](https://github.com/vantages-ai/acta-emdash-plugins/tree/main/plugins/acta-seals) - Hash-locked publishing, human approval, and cryptographic seals (`@vantages/acta-seals`) / 哈希锁定发布、人工审批与加密封印
+  - [acta-radar](https://github.com/vantages-ai/acta-emdash-plugins/tree/main/plugins/acta-radar) - Agent-readiness reports, watchlists, drift, and bot triage (`@vantages/acta-radar`) / Agent 就绪报告、观察名单、漂移与机器人分诊
+  - [acta-steward](https://github.com/vantages-ai/acta-emdash-plugins/tree/main/plugins/acta-steward) - EU AI Act Art. 4/14 attestation records (`@vantages/acta-steward`) / 《欧盟 AI 法案》第 4/14 条治理证明
+  - [acta-remix](https://github.com/vantages-ai/acta-emdash-plugins/tree/main/plugins/acta-remix) - Contributor-clamped remix drafts pending steward review (`@vantages/acta-remix`) / 贡献者草稿工作室（待 Steward 审阅）
+  - [acta-calculators](https://github.com/vantages-ai/acta-emdash-plugins/tree/main/plugins/acta-calculators) - Quote-only EU AI Act risk and penalty estimators (`@vantages/acta-calculators`) / 只报价的风险分级与罚金估算
 
 PRs welcome / 欢迎投稿.
 

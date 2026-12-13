@@ -110,6 +110,8 @@ Source: [emdash monorepo `templates/`](https://github.com/emdash-cms/emdash/tree
 - [emdash-site-blog-starter](https://github.com/WellDunDun/emdash-site-blog-starter) - AI-ready marketing + blog starter (D1/R2, search, RSS, modular blocks) / 营销站 + 博客起步模板（D1/R2、搜索、RSS、模块化区块） · ★0 · forks 0 · updated 2026-11-05
 - [emdash-blog-ja](https://github.com/okinako-chan/emdash-blog-ja) - Japanese blog template from official blog-cloudflare (copy, dates, wrap, fonts) / 面向日语的博客模板（基于官方 blog-cloudflare） · ★0 · forks 0 · updated 2026-11-01
 - [ECMS](https://github.com/mhmmtkrmn99-blip/ECMS) - Bilingual EN/TR publishing starter: editor, menus, widgets, search, SEO (`ecms`) / 英/土双语发布起步模板（编辑器、菜单、搜索、SEO） · ★1 · forks 0 · updated 2026-12-06
+- [content-site-starter](https://github.com/wrux/content-site-starter) - GitHub template: Astro 7 + EmDash + Tailwind + sigmx on Workers / 内容站起步模板（Astro 7、Tailwind、sigmx）
+- [MRKRN Studio](https://github.com/iraghav7/mrkrn-studio) - Zero-code publishing CMS template on EmDash 1.7 ([live](https://www.mrkrn.com)) / 零代码发布 CMS 模板
 
 ### Marketing & Landing / 营销与落地页
 
@@ -120,6 +122,7 @@ Source: [emdash monorepo `templates/`](https://github.com/emdash-cms/emdash/tree
 - [Astronomic Starter](https://github.com/astronomic-dev/astronomic-starter) - Free Astro + EmDash product-site starter with blog and guides ([site](https://astronomic.dev/themes/starter)) / 免费产品站起步模板（博客与指南） · ★0 · forks 0 · updated 2026-11-20
 - [NuuStudio Brochure](https://github.com/nuulabhq-sandbox/nuustudio-starter-emdash) - Brochure starter with NuuStudio visual builder on Workers or Node / 宣传册起步：NuuStudio 可视化构建（Workers 或 Node） · ★0 · forks 0 · updated 2026-11-29
 - [emdash-panel-starter](https://github.com/Gho-stt/emdash-panel-starter) - Client-site starter: Polish admin, live edit, preview plugin, Node/VPS / 客户站起步：波兰语后台、现场编辑、预览插件（Node/VPS） · ★0 · forks 0 · updated 2026-12-03
+- [La Forge site vitrine](https://github.com/wendy-asmatico/TemplateVitrine) - Client vitrine template: admin edits content only (`la-forge-site-vitrine`) / 客户展示站模板（后台只改内容）
 
 ### Portfolio & Personal / 作品集与个人站
 
@@ -161,6 +164,7 @@ Source: [emdash monorepo `templates/`](https://github.com/emdash-cms/emdash/tree
 - [Vesper](https://github.com/astronomic-dev/vesper) - Free Astro personal blog/portfolio theme with an EmDash content source ([demo](https://astronomic.dev/themes/vesper)) / 免费个人博客/作品集主题（可选 EmDash 内容源） · ★0 · forks 0 · updated 2026-11-26
 - [Fluent 2](https://github.com/cherryfops/emdash-fluent2) - Publishing theme on Microsoft Fluent 2 (articles, docs, landing layouts) / Fluent 2 发布主题（长文、文档、落地页布局） · ★0 · forks 0 · updated 2026-12-05
 - [Serein](https://github.com/hiyouli/serein) - Quiet low-saturation Cloudflare blog theme (`emdash-serein-theme`, [live](https://www.hiyouli.com)) / 低饱和极简博客主题 · ★1 · forks 0 · updated 2026-12-01
+- [Breeze](https://github.com/weblabo/emdash-theme-breeze) - Editorial blog theme for EmDash on Workers (`emdash-theme-breeze`) / 编辑向博客主题
 
 ### Deploy & Stack Starters / 部署与技术栈脚手架
 
@@ -184,6 +188,7 @@ Source: [emdash monorepo `templates/`](https://github.com/emdash-cms/emdash/tree
 ### Vertical / Industry / 垂直行业
 
 - [EmDash Webcomic Kit](https://github.com/matterandmotion/emdash-webcomic-kit) - Webcomic starter: reader, archives, early access, Stripe/Patreon/Ko-fi / 条漫起步：阅读器、归档、抢先阅读与支持者支付 · ★0 · forks 0 · updated 2026-12-06
+- [Interior design template](https://github.com/FIKANOVA/emdash-interior-design-template) - Interior-studio starter by Gridnara ([demo](https://tavren-fold.templates.fikanova.com), [marketplace](https://templates.fikanova.com/tavren-fold)) / 室内设计工作室起步模板
 
 PRs welcome / 欢迎投稿.
 

@@ -119,6 +119,7 @@ PRs welcome / 欢迎投稿.
 - [coursweb/emdash](https://github.com/coursweb/emdash) - French tutorial for EmDash CMS ([live](https://cours-web.ch/emdash/)) / EmDash 法语教程
 - [emdash-code-website](https://github.com/jithinsk/emdash-code-website) - Docs for emdash-header-footer-code ([live](https://emdash-code.jithins.dev)) / header-footer-code 插件文档站
 - [emdash-claudecode-coderouter-pstack-dockersandboxes](https://github.com/stangler/emdash-claudecode-coderouter-pstack-dockersandboxes) - Notes for installing EmDash in Docker Sandboxes with Claude Code + CodeRouter / 在 Docker Sandboxes 里用 Claude Code + CodeRouter 安装 EmDash
+- [tukanglogo3d-case-study](https://github.com/yusabdul/tukanglogo3d-case-study) - Case study: rebuild TukangLogo3D.com on Astro + EmDash / 案例：用 Astro + EmDash 重建 TukangLogo3D.com
 
 PRs welcome / 欢迎投稿.
 
@@ -263,6 +264,12 @@ Public sites built on EmDash. Source to browse — **not** reusable starters (th
 - [emdash-news-portal](https://github.com/primadesainweb/emdash-news-portal) - News portal on Astro + EmDash ([live](https://news.webdesgn.my.id)) / EmDash 新闻门户
 - [aflamrip/emdash](https://github.com/aflamrip/emdash) - Movies and TV catalog on EmDash ([live](https://emdash.aflamrip.workers.dev)) / 影视目录站
 - [Instituto Primo Capraro](https://github.com/gleguizamon/emdash-capraro-web) - School site migrating from WordPress ([live](https://emdash-capraro-web.instituto-primo-capraro.workers.dev)) / 学校站（WordPress 迁入中）
+- [thibaultvieux-blog](https://github.com/melkir/thibaultvieux-blog) - EN/FR/JA blog on Workers D1+R2 ([live](https://blog.thibaultvieux.com)) / 英/法/日博客
+- [Chopkii](https://github.com/lamduong9/petloxtus-dog-balls) - B2B pet-product catalog migrated from WordPress ([live](https://chopkii.com)) / 宠物用品 B2B 目录（WordPress 迁入）
+- [Lignin Eco](https://github.com/nlevitski/lignineco-emdash) - EN/PL marketing site on Node + SQLite ([live](https://lignineco.com)) / 英/波营销站
+- [chrispappas resume](https://github.com/chrispappas/resume-emdash) - Resume site on Workers ([live](https://resume-emdash.nexventures.workers.dev)) / 简历站
+- [Kibou Fes](https://github.com/happyseka/kiboufes_emdash) - Festival site on custom domains ([live](https://kibou-fes.com)) / 祭典站点
+- [Vida Latina](https://github.com/vidalatina/website) - Latin dance studio and bar in Osaka, JA/EN ([live](https://vidalatinajapan.com)) / 大阪拉丁舞工作室（日/英）
 
 PRs welcome / 欢迎投稿.
 
