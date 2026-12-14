@@ -88,6 +88,7 @@ Shipped in the [emdash monorepo `packages/plugins`](https://github.com/emdash-cm
 - [emdash-geo](https://github.com/noelserdna/emdash-geo) - GEO/SEO: Markdown content negotiation, `llms.txt`, and AI-agent readability (`emdash-geo`) / GEO/SEO：Markdown 内容协商、llms.txt 与 AI 可读性 · ★0 · forks 0 · updated 2026-12-02
 - [SEO Toolkit](https://github.com/diverstage/emdash-plugin-seo-toolkit) - Sandboxed SEO scoring for EN/JA, no outbound network (`seo-toolkit`, [registry](https://plugins.emdashcms.com/plugins/@diverstage.bsky.social/seo-toolkit)) / 沙箱 SEO 评分（英/日，无外网） · ★0 · forks 0 · updated 2026-12-07
 - [ShareofAI Content Readiness](https://github.com/kprojectship/shareofai-integrations/tree/main/shareofai) - Local content-readiness checks for AI answers (`shareofai`) / 本地检查内容是否适合 AI 回答
+- [emdash-plugin-link-check](https://github.com/Hyphio/emdash-plugin-link-check) - Broken link and missing image checker with a Broken links page in the admin (`@cuongthach.com/link-check`, [registry](https://plugins.emdashcms.com/plugins/@cuongthach.com/link-check)) / 失效链接与缺失图片检查，在后台 Broken links 页面列出
 
 ### Email & Forms / 邮件与表单
 
