@@ -80,6 +80,7 @@ PRs welcome / 欢迎投稿 — see [PLUGINS.md](./PLUGINS.md) and [CONTRIBUTING.
 - [app-composer](https://github.com/loftwah/app-composer) - Agent-operated mini-app composer on EmDash + Cloudflare Workers ([live](https://composer.loftwah.com)) / 基于 EmDash + Workers 的 Agent 小应用编排平台
 - [emdash-kit](https://github.com/xPonential-Labs/emdash-kit) - Shared Worker entry, Astro config, and content tools for Cloudflare Workers Free sites / 面向 Workers Free 站点的共享 Worker 入口、Astro 配置与内容工具
 - [emdash-panel](https://github.com/bitdoze/emdash-panel) - Single-VPS hosting panel for EmDash sites ([panel.emdashhq.com](https://panel.emdashhq.com)) / 单机 VPS 上的 EmDash 站点托管面板
+- [Hyphio](https://hyphio.com) - Managed EmDash hosting on Cloudflare with a dashboard for domains, backups and plugins / 基于 Cloudflare 的 EmDash 托管服务，带域名、备份与插件管理后台
 - [emdash-baseline](https://github.com/Vermeulen-Solutions/emdash-baseline) - Visual-first Astro toolkit: Dev HUD, component calibration, schema safeguards / 可视化 Astro 工具包：Dev HUD、组件校准、schema 护栏
 - [Post To EmDash](https://github.com/RieTamura/Post-To-EmDash) - Obsidian plugin: publish notes to EmDash as posts (images, tags, categories) / Obsidian 插件：把笔记发到 EmDash（含图、标签、分类）
 - [LYNX](https://github.com/realmag777/lynx-emdash) - Spreadsheet bulk editor + MCP tools for EmDash entries / 表格式批量编辑 + MCP（面向 EmDash 条目）
