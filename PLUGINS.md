@@ -89,6 +89,8 @@ Shipped in the [emdash monorepo `packages/plugins`](https://github.com/emdash-cm
 - [SEO Toolkit](https://github.com/diverstage/emdash-plugin-seo-toolkit) - Sandboxed SEO scoring for EN/JA, no outbound network (`seo-toolkit`, [registry](https://plugins.emdashcms.com/plugins/@diverstage.bsky.social/seo-toolkit)) / 沙箱 SEO 评分（英/日，无外网） · ★0 · forks 0 · updated 2026-12-07
 - [emdash-plugin-link-check](https://github.com/Hyphio/emdash-plugin-link-check) - Broken link and missing image checker with a Broken links page in the admin (`@cuongthach.com/link-check`, [registry](https://plugins.emdashcms.com/plugins/@cuongthach.com/link-check)) / 失效链接与缺失图片检查，在后台 Broken links 页面列出
 - [ShareofAI Content Readiness](https://github.com/kprojectship/shareofai-integrations/tree/main/shareofai) - Local content-readiness checks for AI answers (`shareofai`) / 本地检查内容是否适合 AI 回答 · ★0 · forks 0 · updated 2026-11-03
+- [LucideSEO](https://github.com/lucideseo/emdash-plugin) - Import LucideSEO-approved pages as drafts and report live URLs (`lucideseo-emdash-plugin`) / 把 LucideSEO 已审页面导入为草稿并回写线上地址
+- [emdash-plugin-ga4 (zwebsites-ca)](https://github.com/zwebsites-ca/emdash-plugin-ga4) - GA4, GTM, Search Console, and Ads IDs on public pages (`emdash-plugin-ga4`) / 前台注入 GA4、GTM、Search Console 与 Ads
 
 ### Email & Forms / 邮件与表单
 
@@ -145,6 +147,8 @@ Shipped in the [emdash monorepo `packages/plugins`](https://github.com/emdash-cm
 - [Formdash](https://github.com/vuenice/formdash) - Drag-and-drop form builder with conditional and multi-step forms (`@formdash/core`) / 拖拽表单构建（条件逻辑、多步表单） · ★0 · forks 0 · updated 2026-12-15
 - [emforms](https://github.com/aaharidy/emforms) - Native forms, surveys, and conversational forms with an inbox (`emforms`) / 原生表单、问卷与对话式表单（自带收件箱） · ★0 · forks 0 · updated 2026-12-07
 - [emdash-plugin-comail](https://github.com/Work-Right/emdash-plugin-comail) - comail.at transport for magic links, invites, and `ctx.email.send()` (`emdash-plugin-comail`) / 用 comail.at 发信（魔法链接、邀请与插件邮件） · ★0 · forks 0 · updated 2026-12-07
+- [emdash-smtp (Seitzdominik)](https://github.com/Seitzdominik/emdash-smtp) - SMTP delivery on Workers with encrypted passwords and provider presets (`emdash-smtp`) / Workers 上 SMTP 发信（加密密码、常用服务商模板）
+- [emdash-forms (carnevalecloud)](https://github.com/carnevalecloud/emdash-forms) - Headless form builder: definitions, inbox, and site renderer (`@carnevalecloud/emdash-forms`) / 无头表单构建：定义、收件箱与前台渲染
 
 ### Commerce / 电商
 
@@ -251,6 +255,10 @@ Shipped in the [emdash monorepo `packages/plugins`](https://github.com/emdash-cm
 - [emdash-plugin-retouche](https://github.com/wallforfry/emdash-plugin-retouche) - Retouch phone photos of drawings: white paper, contrast, sensible size / 修整手绘手机照片（白底、对比度、尺寸） · ★0 · forks 0 · updated 2026-12-03
 - [R2 Files (gatilab)](https://github.com/gatilab/emdash-r2-files) - R2 media provider for ZIP/DOCX/CSV and sanitized SVG (`@gatilab/emdash-r2-files`) / R2 文件库：ZIP/DOCX/CSV 与消毒 SVG · ★0 · forks 0 · updated 2026-12-01
 - [emdash-plugin-media-rotation](https://github.com/azydeco/emdash-plugin-media-rotation) - Schedule media replacements by date range (`@azydeco/emdash-plugin-media-rotation`) / 按日期范围轮换媒体 · ★0 · forks 0 · updated 2026-12-09
+- [three.ws 3D Embeds](https://github.com/nirholas/emdash-plugin-three-ws) - Embed three.ws 3D agents, GLB models, and Solana token scenes (`three-ws`) / 嵌入 three.ws 3D Agent、GLB 与 Solana 场景
+- [ReelBoost](https://github.com/nesmachny/emdash-reelboost) - Corner video bubble that opens into a player (`emdash-reelboost`) / 角落视频气泡，点开成播放器
+- [emdash-mapbox](https://github.com/bytecore-dev/emdash-mapbox-plugin) - Sandboxed Mapbox GL JS map on a page (`@bytecore-dev/emdash-mapbox`) / 沙箱 Mapbox 地图
+- [emdash-plugin-image-upscale](https://github.com/diogoascarneiro/emdash-plugin-image-upscale) - AI-upscale small media-library images and swap them into posts / 用 AI 放大媒体库小图并替换进文章
 
 ### Content, Fields & Editor / 内容、字段与编辑器
 
@@ -311,6 +319,7 @@ Shipped in the [emdash monorepo `packages/plugins`](https://github.com/emdash-cm
 - [Duplicate Entry](https://github.com/haradacreate-cloud/emdash-duplicate-entry) - Duplicate an entry as a draft, including fields, taxonomy, and media (`duplicate-entry`) / 一键复制条目为草稿（字段、分类、媒体） · ★0 · forks 0 · updated 2026-12-02
 - [EmDash Builder](https://github.com/aburtocampos/emdash-builder) - Lightweight visual page builder in admin (`@aburto/emdash-builder`, MVP) / 轻量可视化页面构建器（MVP） · ★0 · forks 0 · updated 2026-11-29
 - [emdash-firmendaten](https://github.com/Seitzdominik/emdash-firmendaten) - Company legal data, hours, FAQ, and JSON-LD with `{undt.*}` placeholders (`emdash-firmendaten`) / 企业必填信息、营业时间、FAQ 与 JSON-LD 占位符 · ★0 · forks 0 · updated 2026-12-14
+- [emdash-plugin-footnotes](https://github.com/stijn/emdash-plugin-footnotes) - Editor footnote button, auto-numbering, and notes beside the text (`emdash-plugin-footnotes`) / 编辑器脚注按钮、自动编号与文旁注释
 
 ### Accessibility, Privacy & Security / 无障碍、隐私与安全
 
@@ -347,6 +356,7 @@ Shipped in the [emdash monorepo `packages/plugins`](https://github.com/emdash-cm
 - [LangRelay](https://github.com/langrelay/emdash) - Push live-page changes to LangRelay for translation (`@langrelay/emdash-plugin`) / 把已发布页变更推到 LangRelay 做翻译 · ★0 · forks 0 · updated 2026-11-07
 - [Eventual RSVP Locales](https://github.com/Vermeulen-Solutions/eventual-rsvp-locales) - Translation packs and message runtime for Eventual RSVP plugins (`@vermeulen.solutions/eventual-locales`) / Eventual RSVP 插件的翻译包与消息运行时 · ★0 · forks 0 · updated 2026-12-09
 - [plugin-emdash-translator](https://github.com/mohamedelbachir/plugin-emdash-translator) - Field-by-field DeepL translation into other locales / 按字段用 DeepL 翻译到其他语言 · ★0 · forks 0 · updated 2026-12-04
+- [emdash-ko](https://github.com/robfold/emdash-ko) - Unofficial Korean admin translation catalog and review (`emdash-ko`) / 非官方后台韩语翻译与校对
 
 ### Integrations & Notifications / 集成与通知
 
@@ -386,6 +396,10 @@ Shipped in the [emdash monorepo `packages/plugins`](https://github.com/emdash-cm
 - [Kitful](https://github.com/Kitful/emdash-plugin-kitful) - Publish Kitful SEO articles as posts (`kitful`, [docs](https://kitful.ai/docs/integrations/emdash)) / 把 Kitful SEO 文章发成帖子 · ★0 · forks 0 · updated 2026-12-05
 - [Agent Gift](https://github.com/MakikoOhashi/emdash-agent-gift) - JSON-LD signpost that hides a gift for visiting AI agents (`agent-gift`, [registry](https://plugins.emdashcms.com/plugins/@makikoohashi.bsky.social/agent-gift)) / 给来访 AI Agent 的 JSON-LD 礼物路标 · ★0 · forks 0 · updated 2026-12-04
 - [emdash-markdown-import](https://github.com/BennyThink/emdash-markdown-import) - Import Markdown as editable drafts (`emdash-markdown-import`) / 把 Markdown 导入为可编辑草稿 · ★0 · forks 0 · updated 2026-12-01
+- [emdash-plugin-workers-builds](https://github.com/ts-76/emdash-plugin-workers-builds) - Trigger Cloudflare Workers Builds from publication hooks (`emdash-plugin-workers-builds`) / 发布时触发 Cloudflare Workers Builds
+- [emdash-plugin-google-calendar](https://github.com/LOSRC/emdash-plugin-google-calendar) - Read a Google Calendar via service account and expose upcoming events (`@losrc/emdash-plugin-google-calendar`) / 用服务账号读取 Google 日历并展示近期活动
+- [emdash-bridge](https://github.com/AnchorGenius/emdash-bridge) - Sandboxed AnchorGenius Bridge Protocol v2 for EmDash (`@anchorgenius/emdash-bridge`) / AnchorGenius Bridge Protocol v2 沙箱插件
+- [EmDash Publisher](https://github.com/Orlinkzz/emdash-publisher) - Publish into EmDash with scoped, revocable tokens (`emdash-publisher`) / 用可撤销的作用域令牌向 EmDash 发稿
 
 ### Learning & Verticals / 学习与垂直领域
 
@@ -412,6 +426,8 @@ Shipped in the [emdash monorepo `packages/plugins`](https://github.com/emdash-cm
 - [movies-tv-manager](https://github.com/aflamrip/emdash/tree/main/plugins/movies-tv-manager) - Movies/TV JSON-LD, ElCinema import, and series manager (`@ma3ak/movies-tv-manager`) / 影视 JSON-LD、ElCinema 导入与剧集管理 · ★0 · forks 0 · updated 2026-12-11
 - [emdash-plugin-gathering](https://github.com/Work-Right/emdash-plugin-gathering) - Invite-only gatherings: atproto login, waitlist, RSVP form, and broadcasts (`emdash-plugin-gathering`) / 邀请制活动：atproto 登录、候补、报名表与广播 · ★0 · forks 0 · updated 2026-12-07
 - [lukurauha shelf](https://github.com/Yusaku01/lukurauha-shelf) - Paged reading shelf for long Markdown (`@lukurauha/shelf`, [docs](https://shelf.lukurauha.me)) / 长文分页阅读架 · ★1 · forks 1 · updated 2026-12-13
+- [emdash-events (carnevalecloud)](https://github.com/carnevalecloud/emdash-events) - Headless event management for community sites (`@carnevalecloud/emdash-events`) / 面向社区站点的无头活动管理
+- [Lower League Manager](https://github.com/sbolen/emdash-plugin-lower-league-manager) - Amateur football league data and public display (`emdash-plugin-lower-league-manager`) / 业余足球联赛数据与前台展示
 
 ### Auth & Identity / 认证与身份
 
@@ -433,6 +449,8 @@ Shipped in the [emdash monorepo `packages/plugins`](https://github.com/emdash-cm
 - [pi-durable](https://github.com/dinkuskit/pi-durable) - Serverless Pi Durable agent beside the EmDash site (`@dinkuskit/pi-durable`) / 在站点旁跑 Pi Durable Agent · ★0 · forks 0 · updated 2026-11-30
 - [openclaw](https://github.com/dinkuskit/openclaw) - Connect OpenClaw agents to admin with Block Kit approvals (`@dinkuskit/openclaw`) / 把 OpenClaw Agent 接到后台（Block Kit 审批） · ★1 · forks 0 · updated 2026-11-11
 - [emdash-assistant](https://github.com/danielbodnar/emdash-assistant) - In-admin AI chat that drafts, publishes, and uses MCP/tools (`emdash-assistant`) / 后台 AI 对话：起草、发布与 MCP/工具 · ★1 · forks 0 · updated 2026-12-07
+- [emdash-plugin-appearance](https://github.com/LOSRC/emdash-plugin-appearance) - Admin Appearance page: colours, Google Fonts, and CSS variables (`@losrc/emdash-plugin-appearance`) / 后台外观页：颜色、Google Fonts 与 CSS 变量
+- [emdash-design-system](https://github.com/Seitzdominik/emdash-design-system) - Visual design tokens: colours, type scale, and logo variants (`emdash-design-system`) / 可视化设计 token：颜色、字号阶梯与 Logo 变体
 
 ### Search / 搜索
 
@@ -531,6 +549,13 @@ Shipped in the [emdash monorepo `packages/plugins`](https://github.com/emdash-cm
   - [acta-steward](https://github.com/vantages-ai/acta-emdash-plugins/tree/main/plugins/acta-steward) - EU AI Act Art. 4/14 attestation records (`@vantages/acta-steward`) / 《欧盟 AI 法案》第 4/14 条治理证明
   - [acta-remix](https://github.com/vantages-ai/acta-emdash-plugins/tree/main/plugins/acta-remix) - Contributor-clamped remix drafts pending steward review (`@vantages/acta-remix`) / 贡献者草稿工作室（待 Steward 审阅）
   - [acta-calculators](https://github.com/vantages-ai/acta-emdash-plugins/tree/main/plugins/acta-calculators) - Quote-only EU AI Act risk and penalty estimators (`@vantages/acta-calculators`) / 只报价的风险分级与罚金估算
+- [orClickag plugins](https://github.com/orClickag/plugins-emdash) - Orclick EmDash plugins: media processing and SEO audit (`media-orclick`, `seo-orclick`) / Orclick 插件合集：媒体处理与 SEO 审计
+  - [media-orclick](https://github.com/orClickag/plugins-emdash/tree/main/packages/media-orclick) - WebP variants, focal-point, H.264, Img/Video components (`media-orclick`) / WebP、焦点、H.264 与响应式图片/视频
+  - [seo-orclick](https://github.com/orClickag/plugins-emdash/tree/main/packages/seo-orclick) - Bilingual SEO audit, metadata, and Schema.org (`seo-orclick`) / 双语 SEO 审计、元数据与 Schema.org
+- [MatchSheet](https://github.com/FIKANOVA/emdash-sports) - Sports plugins and club starter: fixtures, tables, matchday emails (`@matchsheet/*`, [templates.fikanova.com](https://templates.fikanova.com)) / 俱乐部体育插件合集：赛程、积分榜与比赛日邮件
+  - [sports](https://github.com/FIKANOVA/emdash-sports/tree/main/packages/sports) - Fixtures, results, league tables, and calendar feeds (`@matchsheet/sports`) / 赛程、赛果、积分榜与日历订阅
+  - [matchday](https://github.com/FIKANOVA/emdash-sports/tree/main/packages/matchday) - Match reminders and fan emails with double opt-in (`@matchsheet/matchday`) / 比赛提醒与球迷邮件（二次确认）
+  - [roles](https://github.com/FIKANOVA/emdash-sports/tree/main/packages/roles) - Limit which collections staff groups may save and publish (`@matchsheet/roles`) / 按岗位限制可保存/发布的集合
 
 PRs welcome / 欢迎投稿.
 

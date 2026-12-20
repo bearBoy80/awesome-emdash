@@ -112,6 +112,7 @@ Source: [emdash monorepo `templates/`](https://github.com/emdash-cms/emdash/tree
 - [ECMS](https://github.com/mhmmtkrmn99-blip/ECMS) - Bilingual EN/TR publishing starter: editor, menus, widgets, search, SEO (`ecms`) / 英/土双语发布起步模板（编辑器、菜单、搜索、SEO） · ★1 · forks 0 · updated 2026-12-06
 - [content-site-starter](https://github.com/wrux/content-site-starter) - GitHub template: Astro 7 + EmDash + Tailwind + sigmx on Workers / 内容站起步模板（Astro 7、Tailwind、sigmx） · ★0 · forks 0 · updated 2026-12-08
 - [MRKRN Studio](https://github.com/iraghav7/mrkrn-studio) - Zero-code publishing CMS template on EmDash 1.7 ([live](https://www.mrkrn.com)) / 零代码发布 CMS 模板 · ★0 · forks 0 · updated 2026-12-10
+- [emdash-starter-kit](https://github.com/kv0906/emdash-starter-kit) - Client-neutral Astro + EmDash site to clone per client (Workers, D1, R2) / 按客户克隆的中立站点起步（Workers、D1、R2）
 
 ### Marketing & Landing / 营销与落地页
 
@@ -123,6 +124,7 @@ Source: [emdash monorepo `templates/`](https://github.com/emdash-cms/emdash/tree
 - [NuuStudio Brochure](https://github.com/nuulabhq-sandbox/nuustudio-starter-emdash) - Brochure starter with NuuStudio visual builder on Workers or Node / 宣传册起步：NuuStudio 可视化构建（Workers 或 Node） · ★0 · forks 0 · updated 2026-11-29
 - [emdash-panel-starter](https://github.com/Gho-stt/emdash-panel-starter) - Client-site starter: Polish admin, live edit, preview plugin, Node/VPS / 客户站起步：波兰语后台、现场编辑、预览插件（Node/VPS） · ★0 · forks 0 · updated 2026-12-03
 - [La Forge site vitrine](https://github.com/wendy-asmatico/TemplateVitrine) - Client vitrine template: admin edits content only (`la-forge-site-vitrine`) / 客户展示站模板（后台只改内容） · ★0 · forks 0 · updated 2026-12-14
+- [Astro Launchpad](https://github.com/roicort/launchpad-emdash) - Agency starter: MDX blog, search, RSS, and EmDash seed / 机构起步模板：MDX 博客、搜索、RSS 与 EmDash seed
 
 ### Portfolio & Personal / 作品集与个人站
 
@@ -184,6 +186,7 @@ Source: [emdash monorepo `templates/`](https://github.com/emdash-cms/emdash/tree
 - [astro-emdash-famiami](https://github.com/yarnetsky/astro-emdash-famiami) - Marketing + blog + docs starter for Dokploy (SQLite + R2) / Dokploy 营销/博客/文档起步（SQLite + R2） · ★0 · forks 0 · updated 2026-12-07
 - [Emdash Plat](https://github.com/FengHuaworker/Emdash-Plat) - Multi-tenant EmDash blogs on Workers: register a subdomain and get a site ([live](https://yerinblog.cc.cd)) / 多租户博客平台：注册子域即建站 · ★1 · forks 0 · updated 2026-11-21
 - [emdash-uikit-xano](https://github.com/persephonepunch/emdash-uikit-xano) - UIkit blocks themed from CRM Sync, plus Xano list/form blocks on Workers / UIkit 区块起步（CRM Sync 品牌 + Xano 列表/表单） · ★1 · forks 0 · updated 2026-12-04
+- [emdash-sqlserv](https://github.com/SyahrulBhudiF/emdash-sqlserv) - Official-style starter wired to Microsoft SQL Server (no SQLite fallback) / 接 Microsoft SQL Server 的起步模板（无 SQLite 回退）
 
 ### Vertical / Industry / 垂直行业
 

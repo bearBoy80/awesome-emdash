@@ -103,6 +103,12 @@ PRs welcome / 欢迎投稿 — see [PLUGINS.md](./PLUGINS.md) and [CONTRIBUTING.
 - [emdash-schema-kit](https://github.com/bbtgnn/emdash-schema-kit) - Code-first TypeScript schema definitions and checksummed migrations (`@bbtgnn/emdash-schema-kit`) / 代码优先 schema 定义与校验和迁移
 - [emdash-client-guide-kit](https://github.com/matterandmotion/emdash-client-guide-kit) - Kit for coding agents to write a private Starlight guide per EmDash client site / 给 Agent 写客户站私有 Starlight 指南的工具包
 - [emdash-client-guide-example](https://github.com/matterandmotion/emdash-client-guide-example) - Public Halden guide built with the kit ([live](https://emdash-guide-example.matterandmotion.studio)) / 工具包公开示例指南
+- [EmDash Sync (Obsidian)](https://github.com/ianhyzy/obsidian-emdash) - Push notes to EmDash as drafts and pull admin edits back / 把笔记推成草稿，并把后台修改拉回 Obsidian
+- [@dinkuskit/create](https://github.com/dinkuskit/create) - Scaffold a sandboxed EmDash + DinkusKit commerce store (`npm create @dinkuskit@latest`) / 脚手架：沙箱 EmDash + DinkusKit 商店
+- [emdash-engineering](https://github.com/navidamirnejat-design/emdash-engineering) - Agent skill for EmDash sites, themes, and plugins (EN/FA) / EmDash 站点、主题与插件的 Agent Skill
+- [emdash-b2b-builder](https://github.com/samlau0086/emdash-b2b-builder) - Agent skill for B2B inquiry sites on EmDash + Astro + Tailwind / 用 EmDash 做外贸询盘站的 Agent Skill
+- [emdash-secrets](https://github.com/Seitzdominik/emdash-secrets) - AES-256-GCM secret box for EmDash plugins (`emdash-secrets`) / 给插件加密存密码/API key
+- [Hyphio Claude plugin](https://github.com/Hyphio/claude-plugin) - Read-only MCP: ask an AI about Hyphio-hosted EmDash sites ([hyphio.com](https://hyphio.com)) / 只读 MCP：向 AI 询问 Hyphio 托管的 EmDash 站点
 
 PRs welcome / 欢迎投稿.
 
@@ -273,6 +279,12 @@ Public sites built on EmDash. Source to browse — **not** reusable starters (th
 - [chrispappas resume](https://github.com/chrispappas/resume-emdash) - Resume site on Workers ([live](https://resume-emdash.nexventures.workers.dev)) / 简历站
 - [Kibou Fes](https://github.com/happyseka/kiboufes_emdash) - Festival site on custom domains ([live](https://kibou-fes.com)) / 祭典站点
 - [Vida Latina](https://github.com/vidalatina/website) - Latin dance studio and bar in Osaka, JA/EN ([live](https://vidalatinajapan.com)) / 大阪拉丁舞工作室（日/英）
+- [arctableau](https://github.com/stonebower/arctableau) - EmDash explorer site ([live](https://arctableau.com)) / EmDash 探索站
+- [the peak lab](https://github.com/pixelmACx/tpl-astro) - Agency site migrated from Webflow ([live](https://thepeaklab.com)) / 从 Webflow 迁入的机构站
+- [mingan.health](https://github.com/samlau0086/medical-emdash) - Medical-services catalog and enquiry forms ([live](https://mingan.health)) / 医疗服务方案站
+- [schacherbauer.me](https://github.com/schachem/schacherbauer.me) - Personal homepage on Workers D1+R2 ([live](https://schacherbauer.me)) / 个人主页
+- [Creative Club](https://github.com/aidesign/creative-club) - Design-subscription site (Astro 7 + EmDash + GSAP/Three) ([live](https://creative-club.baxtiyorjonsobirjonov.workers.dev)) / 订阅制设计服务站
+- [福岡ランナーズ基地](https://github.com/tatsuki-github/home-page) - Fukuoka running-info site migrated to EmDash ([live](https://fukuoka-runbase.com)) / 福冈跑步资讯站（迁入 EmDash）
 
 PRs welcome / 欢迎投稿.
 
