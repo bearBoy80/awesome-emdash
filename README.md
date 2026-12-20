@@ -121,6 +121,8 @@ PRs welcome / 欢迎投稿.
 - [emdash-code-website](https://github.com/jithinsk/emdash-code-website) - Docs for emdash-header-footer-code ([live](https://emdash-code.jithins.dev)) / header-footer-code 插件文档站
 - [emdash-claudecode-coderouter-pstack-dockersandboxes](https://github.com/stangler/emdash-claudecode-coderouter-pstack-dockersandboxes) - Notes for installing EmDash in Docker Sandboxes with Claude Code + CodeRouter / 在 Docker Sandboxes 里用 Claude Code + CodeRouter 安装 EmDash
 - [tukanglogo3d-case-study](https://github.com/yusabdul/tukanglogo3d-case-study) - Case study: rebuild TukangLogo3D.com on Astro + EmDash / 案例：用 Astro + EmDash 重建 TukangLogo3D.com
+- [Is EmDash production ready?](https://astronin.com/guides/emdash-production-readiness/) - Status check against EmDash 1.8.0 by type of site, with the changes in each release since 1.0
+- [EmDash vs WordPress](https://astronin.com/compare/emdash-vs-wordpress/) - Comparison as of EmDash 1.8.0 and WordPress 7.2: plugin isolation, languages, hosting, imports, and which sites should stay on WordPress
 
 PRs welcome / 欢迎投稿.
 
