@@ -91,6 +91,7 @@ Shipped in the [emdash monorepo `packages/plugins`](https://github.com/emdash-cm
 - [ShareofAI Content Readiness](https://github.com/kprojectship/shareofai-integrations/tree/main/shareofai) - Local content-readiness checks for AI answers (`shareofai`) / 本地检查内容是否适合 AI 回答 · ★0 · forks 0 · updated 2026-11-03
 - [LucideSEO](https://github.com/lucideseo/emdash-plugin) - Import LucideSEO-approved pages as drafts and report live URLs (`lucideseo-emdash-plugin`) / 把 LucideSEO 已审页面导入为草稿并回写线上地址 · ★0 · forks 0 · updated 2026-12-20
 - [emdash-plugin-ga4 (zwebsites-ca)](https://github.com/zwebsites-ca/emdash-plugin-ga4) - GA4, GTM, Search Console, and Ads IDs on public pages (`emdash-plugin-ga4`) / 前台注入 GA4、GTM、Search Console 与 Ads · ★0 · forks 0 · updated 2026-12-15
+- [SEO Autopilot](https://github.com/hieunc229/emdash-plugin-seo-autopilot) - Mini Ahrefs/SemRush: keywords, AI-answer citations, and next actions (`emdash-plugin-seo-autopilot`, [treg.to](https://treg.to)) / 迷你 Ahrefs：关键词、AI 引用与改进动作
 
 ### Email & Forms / 邮件与表单
 
@@ -149,6 +150,8 @@ Shipped in the [emdash monorepo `packages/plugins`](https://github.com/emdash-cm
 - [emdash-plugin-comail](https://github.com/Work-Right/emdash-plugin-comail) - comail.at transport for magic links, invites, and `ctx.email.send()` (`emdash-plugin-comail`) / 用 comail.at 发信（魔法链接、邀请与插件邮件） · ★0 · forks 0 · updated 2026-12-20
 - [emdash-smtp (Seitzdominik)](https://github.com/Seitzdominik/emdash-smtp) - SMTP delivery on Workers with encrypted passwords and provider presets (`emdash-smtp`) / Workers 上 SMTP 发信（加密密码、常用服务商模板） · ★0 · forks 0 · updated 2026-12-21
 - [emdash-forms (carnevalecloud)](https://github.com/carnevalecloud/emdash-forms) - Headless form builder: definitions, inbox, and site renderer (`@carnevalecloud/emdash-forms`) / 无头表单构建：定义、收件箱与前台渲染 · ★0 · forks 0 · updated 2026-12-17
+- [emdash-cloudflare-form (livspect)](https://github.com/livspect/emdash-cloudflare-form) - Contact form with Turnstile and branded HTML via Cloudflare Email Sending (`@livspect/emdash-cloudflare-form`) / 联系表单（Turnstile + Cloudflare Email Sending）
+- [emdash-cloudflare-email (livspect)](https://github.com/livspect/emdash-cloudflare-email) - System email (magic link, invite, reset) via Cloudflare Email Sending (`@livspect/emdash-cloudflare-email`) / 系统邮件走 Cloudflare Email Sending · ★0 · forks 0 · updated 2026-12-17
 
 ### Commerce / 电商
 
@@ -191,6 +194,8 @@ Shipped in the [emdash monorepo `packages/plugins`](https://github.com/emdash-cm
 - [Niaga Autoprint](https://github.com/baguskto/emdash-niaga-autoprint) - Shipping labels, invoices, and packing slips on a thermal printer (`emdash-niaga-autoprint`) / 面单/发票/装箱单自动打印 · ★0 · forks 0 · updated 2026-12-02
 - [Crossly](https://github.com/crossly-dev/crossly-emdash) - Embed live Crossly listings (`crossly-emdash`, [docs](https://crossly.net/docs/ref-embeds)) / 嵌入 Crossly 在售房源 · ★0 · forks 0 · updated 2026-11-30
 - [emdash-plugin-plandalf](https://github.com/plandalf/emdash-plugin-plandalf) - Editor blocks for a Plandalf buy button, inline checkout or countdown timer ([guide](https://plandalf.com/docs/websites/emdash))
+- [Signifyd (DinkusKit)](https://github.com/dinkuskit/signifyd) - Signifyd v3 fraud screening and chargeback guarantee for DinkusKit stores (`@dinkuskit/signifyd`) / DinkusKit 商店的 Signifyd 欺诈筛查与拒付保障
+- [emdash-stripe (livspect)](https://github.com/livspect/emdash-stripe) - Stripe Checkout, Payment Intents, and subscriptions from CMS entries (`@livspect/emdash-stripe`) / 按内容条目收款（Checkout、Payment Intents、订阅）
 
 ### Engagement & Social / 互动与社交
 
@@ -260,6 +265,9 @@ Shipped in the [emdash monorepo `packages/plugins`](https://github.com/emdash-cm
 - [ReelBoost](https://github.com/nesmachny/emdash-reelboost) - Corner video bubble that opens into a player (`emdash-reelboost`) / 角落视频气泡，点开成播放器 · ★0 · forks 0 · updated 2026-12-13
 - [emdash-mapbox](https://github.com/bytecore-dev/emdash-mapbox-plugin) - Sandboxed Mapbox GL JS map on a page (`@bytecore-dev/emdash-mapbox`) / 沙箱 Mapbox 地图 · ★0 · forks 0 · updated 2026-12-20
 - [emdash-plugin-image-upscale](https://github.com/diogoascarneiro/emdash-plugin-image-upscale) - AI-upscale small media-library images and swap them into posts / 用 AI 放大媒体库小图并替换进文章 · ★0 · forks 0 · updated 2026-12-18
+- [emdash-plugin-lightbox (Emrekt-Dev)](https://github.com/Emrekt-Dev/emdash-plugin-lightbox) - Open images in a lightbox with gallery navigation (`emdash-plugin-lightbox`) / 图片灯箱（相册导航）
+- [Image Studio](https://github.com/Emrekt-Dev/emdash-plugin-mesh-gradient) - Featured-image designer: gradients, photos, line and dot overlays (`emdash-plugin-mesh-gradient`) / 特色图设计：渐变、照片与线条点阵
+- [emdash-storage-manager](https://github.com/adinata-id/emdash-storage-manager) - Move media between local disk and S3-compatible storage from admin (`emdash-storage-manager`) / 后台在本地磁盘与 S3 兼容存储间搬迁媒体
 
 ### Content, Fields & Editor / 内容、字段与编辑器
 
@@ -321,6 +329,7 @@ Shipped in the [emdash monorepo `packages/plugins`](https://github.com/emdash-cm
 - [EmDash Builder](https://github.com/aburtocampos/emdash-builder) - Lightweight visual page builder in admin (`@aburto/emdash-builder`, MVP) / 轻量可视化页面构建器（MVP） · ★0 · forks 0 · updated 2026-11-29
 - [emdash-firmendaten](https://github.com/Seitzdominik/emdash-firmendaten) - Company legal data, hours, FAQ, and JSON-LD with `{undt.*}` placeholders (`emdash-firmendaten`) / 企业必填信息、营业时间、FAQ 与 JSON-LD 占位符 · ★0 · forks 0 · updated 2026-12-20
 - [emdash-plugin-footnotes](https://github.com/stijn/emdash-plugin-footnotes) - Editor footnote button, auto-numbering, and notes beside the text (`emdash-plugin-footnotes`) / 编辑器脚注按钮、自动编号与文旁注释 · ★0 · forks 0 · updated 2026-12-14
+- [EmDash Personalization](https://github.com/ianchouinard/emdash-personalization) - Rule-based audience rules, block variations, and previews (`@ianchouinard/emdash-personalization`) / 按受众规则切换区块并预览
 
 ### Accessibility, Privacy & Security / 无障碍、隐私与安全
 
@@ -342,6 +351,8 @@ Shipped in the [emdash monorepo `packages/plugins`](https://github.com/emdash-cm
 - [Privacy Choices (tagperfect)](https://github.com/tagperfect/emdash-plugin-consent) - Cookie banner, Consent Mode v2, and consent-gated GTM/GA4/Meta (`@tagperfect/emdash-plugin-consent`) / Cookie 横幅、Consent Mode v2 与按同意加载标签 · ★0 · forks 0 · updated 2026-12-02
 - [emdash-privacy](https://github.com/theweekendprojects/emdash-privacy) - Per-site GDPR/TDDDG cookie consent with c15t, Consent Mode v2, proof in D1 / 站点 Cookie 同意：c15t、Consent Mode v2、证据存 D1 · ★0 · forks 0 · updated 2026-11-26
 - [Edge Watch](https://github.com/ilicfilip/edge-watch) - Unofficial Cloudflare WAF blocked-request viewer in admin (`emdash-plugin-edge-watch`) / 非官方：在后台查看 Cloudflare 拦截了什么及原因 · ★0 · forks 0 · updated 2026-12-08
+- [Accessibility+ (directory)](https://github.com/rankplusai/emdash-accessibility-directory) - Rank+ visitor accessibility toolbar for the plugin directory (`emdash-accessibility-directory`, [rankplus.io](https://www.rankplus.io/)) / Rank+ 访客无障碍工具条（插件目录版）
+- [Accessibility+ (npm)](https://github.com/rankplusai/emdash-accessibility-npm) - Rank+ visitor accessibility toolbar as a native npm plugin (`@rankplus/emdash-accessibility`) / Rank+ 访客无障碍工具条（npm 原生插件）
 
 ### Internationalization / 国际化
 
@@ -401,6 +412,8 @@ Shipped in the [emdash monorepo `packages/plugins`](https://github.com/emdash-cm
 - [emdash-plugin-google-calendar](https://github.com/LOSRC/emdash-plugin-google-calendar) - Read a Google Calendar via service account and expose upcoming events (`@losrc/emdash-plugin-google-calendar`) / 用服务账号读取 Google 日历并展示近期活动 · ★0 · forks 0 · updated 2026-12-14
 - [emdash-bridge](https://github.com/AnchorGenius/emdash-bridge) - Sandboxed AnchorGenius Bridge Protocol v2 for EmDash (`@anchorgenius/emdash-bridge`) / AnchorGenius Bridge Protocol v2 沙箱插件 · ★0 · forks 0 · updated 2026-12-17
 - [EmDash Publisher](https://github.com/Orlinkzz/emdash-publisher) - Publish into EmDash with scoped, revocable tokens (`emdash-publisher`) / 用可撤销的作用域令牌向 EmDash 发稿 · ★0 · forks 0 · updated 2026-12-19
+- [emdash-plugin-content-sync](https://github.com/Emrekt-Dev/emdash-plugin-content-sync) - Pull another EmDash site over local, with a backup first (`emdash-plugin-content-sync`) / 拉取另一站点覆盖本地（先备份）
+- [emdash-plugin-maintenance-mode (Emrekt-Dev)](https://github.com/Emrekt-Dev/emdash-plugin-maintenance-mode) - Maintenance notice (503) for visitors who are not logged in (`emdash-plugin-maintenance-mode`) / 未登录访客显示维护页（503）
 
 ### Learning & Verticals / 学习与垂直领域
 
@@ -429,6 +442,7 @@ Shipped in the [emdash monorepo `packages/plugins`](https://github.com/emdash-cm
 - [lukurauha shelf](https://github.com/Yusaku01/lukurauha-shelf) - Paged reading shelf for long Markdown (`@lukurauha/shelf`, [docs](https://shelf.lukurauha.me)) / 长文分页阅读架 · ★1 · forks 1 · updated 2026-12-21
 - [emdash-events (carnevalecloud)](https://github.com/carnevalecloud/emdash-events) - Headless event management for community sites (`@carnevalecloud/emdash-events`) / 面向社区站点的无头活动管理 · ★0 · forks 0 · updated 2026-12-17
 - [Lower League Manager](https://github.com/sbolen/emdash-plugin-lower-league-manager) - Amateur football league data and public display (`emdash-plugin-lower-league-manager`) / 业余足球联赛数据与前台展示 · ★0 · forks 0 · updated 2026-12-20
+- [Opening Hours & Closures](https://github.com/Tortoiz-Themes/emdash-opening-hours) - Weekly hours, holidays, open-now status, and Google opening-hours markup (`opening-hours`) / 营业时间、假日、是否营业中与 Google 标记
 
 ### Auth & Identity / 认证与身份
 

@@ -109,6 +109,9 @@ PRs welcome / 欢迎投稿 — see [PLUGINS.md](./PLUGINS.md) and [CONTRIBUTING.
 - [emdash-b2b-builder](https://github.com/samlau0086/emdash-b2b-builder) - Agent skill for B2B inquiry sites on EmDash + Astro + Tailwind / 用 EmDash 做外贸询盘站的 Agent Skill
 - [emdash-secrets](https://github.com/Seitzdominik/emdash-secrets) - AES-256-GCM secret box for EmDash plugins (`emdash-secrets`) / 给插件加密存密码/API key
 - [Hyphio Claude plugin](https://github.com/Hyphio/claude-plugin) - Read-only MCP: ask an AI about Hyphio-hosted EmDash sites ([hyphio.com](https://hyphio.com)) / 只读 MCP：向 AI 询问 Hyphio 托管的 EmDash 站点
+- [@dinkuskit/host](https://github.com/dinkuskit/host) - Store Worker runtime between DinkusKit Commerce, Payments, Ship, and Courier (`@dinkuskit/host`) / DinkusKit 商店 Worker：连接电商、支付、物流
+- [EmDash Flight Server](https://github.com/webmultipliers/emdash-flight-server) - Self-hosted sponsorship ad server on Workers ([playground](https://webmultipliers.github.io/emdash-flight-server/playground/)) / 自托管赞助广告服务器（Cloudflare Workers）
+- [DinkusGuide](https://github.com/dinkuskit/dinkus-guide) - Read-only, source-backed DinkusKit and EmDash guide with an evaluation runner (`@dinkuskit/dinkus-guide`) / 只读 DinkusKit/EmDash 指南与评测
 
 PRs welcome / 欢迎投稿.
 
@@ -285,6 +288,7 @@ Public sites built on EmDash. Source to browse — **not** reusable starters (th
 - [schacherbauer.me](https://github.com/schachem/schacherbauer.me) - Personal homepage on Workers D1+R2 ([live](https://schacherbauer.me)) / 个人主页
 - [Creative Club](https://github.com/aidesign/creative-club) - Design-subscription site (Astro 7 + EmDash + GSAP/Three) ([live](https://creative-club.baxtiyorjonsobirjonov.workers.dev)) / 订阅制设计服务站
 - [福岡ランナーズ基地](https://github.com/tatsuki-github/home-page) - Fukuoka running-info site migrated to EmDash ([live](https://fukuoka-runbase.com)) / 福冈跑步资讯站（迁入 EmDash）
+- [玉名市陸上競技協会](https://github.com/tatsuki-github/tamariku-web) - Tamana athletics association site on Workers D1+R2 ([live](https://tamariku-web.tatsuki-tsuchiyama.workers.dev)) / 玉名市陆协官网
 
 PRs welcome / 欢迎投稿.
 

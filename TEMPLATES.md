@@ -192,6 +192,7 @@ Source: [emdash monorepo `templates/`](https://github.com/emdash-cms/emdash/tree
 
 - [EmDash Webcomic Kit](https://github.com/matterandmotion/emdash-webcomic-kit) - Webcomic starter: reader, archives, early access, Stripe/Patreon/Ko-fi / 条漫起步：阅读器、归档、抢先阅读与支持者支付 · ★0 · forks 0 · updated 2026-12-19
 - [Interior design template](https://github.com/FIKANOVA/emdash-interior-design-template) - Interior-studio starter by Gridnara ([demo](https://tavren-fold.templates.fikanova.com), [marketplace](https://templates.fikanova.com/tavren-fold)) / 室内设计工作室起步模板 · ★0 · forks 0 · updated 2026-12-11
+- [MatchSheet club template](https://github.com/FIKANOVA/matchsheet-club-template) - Sports-club starter: fixtures, tables, match centre ([demo](https://matchsheet.templates.fikanova.com), [marketplace](https://templates.fikanova.com/matchsheet-club)) / 俱乐部体育起步模板：赛程、积分榜与比赛中心
 
 PRs welcome / 欢迎投稿.
 
