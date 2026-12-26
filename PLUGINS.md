@@ -190,6 +190,7 @@ Shipped in the [emdash monorepo `packages/plugins`](https://github.com/emdash-cm
 - [Niaga Shipping Biteship](https://github.com/baguskto/emdash-niaga-shipping-biteship) - Biteship live courier rates, booking, labels, and tracking (`emdash-niaga-shipping-biteship`) / Niaga 的 Biteship 物流（运费、下单、面单、轨迹） · ★0 · forks 0 · updated 2026-12-02
 - [Niaga Autoprint](https://github.com/baguskto/emdash-niaga-autoprint) - Shipping labels, invoices, and packing slips on a thermal printer (`emdash-niaga-autoprint`) / 面单/发票/装箱单自动打印 · ★0 · forks 0 · updated 2026-12-02
 - [Crossly](https://github.com/crossly-dev/crossly-emdash) - Embed live Crossly listings (`crossly-emdash`, [docs](https://crossly.net/docs/ref-embeds)) / 嵌入 Crossly 在售房源 · ★0 · forks 0 · updated 2026-11-30
+- [emdash-plugin-plandalf](https://github.com/plandalf/emdash-plugin-plandalf) - Editor blocks for a Plandalf buy button, inline checkout or countdown timer ([guide](https://plandalf.com/docs/websites/emdash))
 
 ### Engagement & Social / 互动与社交
 
